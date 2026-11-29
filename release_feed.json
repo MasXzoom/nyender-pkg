@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1795896639788,
-  "lastWakeupAt": 1795896639788,
+  "updatedAt": 1795915253147,
+  "lastWakeupAt": 1795915253147,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -125,9 +125,9 @@
       "firstSeenAt": 1795616943472
     },
     "1170608": {
-      "title": "Dune: Part Three",
-      "releaseDate": "2026-12-18",
-      "popularity": 53.5403,
+      "title": "Dune: Bagian Tiga",
+      "releaseDate": "2026-12-15",
+      "popularity": 53.7058,
       "firstSeenAt": 1795578197872
     },
     "1287520": {
@@ -181,7 +181,7 @@
     "1406492": {
       "title": "La venganza del Charro Negro",
       "releaseDate": "2026-10-22",
-      "popularity": 79.101,
+      "popularity": 94.9991,
       "firstSeenAt": 1795616943472
     },
     "1408207": {
@@ -247,7 +247,7 @@
     "1599184": {
       "title": "斗破苍穹剧场版：双帝之战",
       "releaseDate": "2026-11-22",
-      "popularity": 52.8326,
+      "popularity": 37.7922,
       "firstSeenAt": 1795578197872
     },
     "1618188": {
@@ -265,7 +265,7 @@
     "1690098": {
       "title": "Sidelined 3: End Game",
       "releaseDate": "2026-11-26",
-      "popularity": 27.2898,
+      "popularity": 28.2032,
       "firstSeenAt": 1795896639788
     },
     "1691495": {
