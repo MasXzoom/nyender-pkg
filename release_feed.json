@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796038962637,
-  "lastWakeupAt": 1796038962637,
+  "updatedAt": 1796091458182,
+  "lastWakeupAt": 1796091458182,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -92,8 +92,8 @@
     },
     "1003596": {
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-18",
-      "popularity": 263.0783,
+      "releaseDate": "2026-12-16",
+      "popularity": 267.8189,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
@@ -116,8 +116,8 @@
     },
     "1117898": {
       "title": "The Cat in the Hat",
-      "releaseDate": "2026-11-06",
-      "popularity": 30.1766,
+      "releaseDate": "2026-10-31",
+      "popularity": 28.4222,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
@@ -127,9 +127,9 @@
       "firstSeenAt": 1795616943472
     },
     "1170608": {
-      "title": "Dune: Part Three",
-      "releaseDate": "2026-12-18",
-      "popularity": 54.5824,
+      "title": "Dune: Bagian Tiga",
+      "releaseDate": "2026-12-15",
+      "popularity": 62.937,
       "firstSeenAt": 1795578197872
     },
     "1287520": {
@@ -181,7 +181,7 @@
       "firstSeenAt": 1795578197872
     },
     "1402181": {
-      "title": "சீன்",
+      "title": "Scene",
       "releaseDate": "2026-11-05",
       "popularity": 33.4546,
       "firstSeenAt": 1795979954064
@@ -189,7 +189,7 @@
     "1406492": {
       "title": "La venganza del Charro Negro",
       "releaseDate": "2026-10-22",
-      "popularity": 102.4486,
+      "popularity": 82.9525,
       "firstSeenAt": 1795616943472
     },
     "1408207": {
@@ -213,7 +213,7 @@
     "1473784": {
       "title": "Bunker",
       "releaseDate": "2026-12-11",
-      "popularity": 3.7644,
+      "popularity": 3.7071,
       "firstSeenAt": 1795833856119
     },
     "1503023": {
@@ -234,6 +234,12 @@
       "popularity": 23.5516,
       "firstSeenAt": 1795578197872
     },
+    "1584720": {
+      "title": "Recep İvedik 8: Veresiye",
+      "releaseDate": "2026-12-11",
+      "popularity": 66.2963,
+      "firstSeenAt": 1796091458182
+    },
     "1586748": {
       "title": "Ratu Petaka",
       "releaseDate": "2026-12-03",
@@ -243,7 +249,7 @@
     "1590752": {
       "title": "Pulang Kampung",
       "releaseDate": "2026-11-26",
-      "popularity": 2.3036,
+      "popularity": 3.8662,
       "firstSeenAt": 1795833856119
     },
     "1590933": {
@@ -273,7 +279,7 @@
     "1690098": {
       "title": "Sidelined 3: End Game",
       "releaseDate": "2026-11-26",
-      "popularity": 26.7477,
+      "popularity": 25.5785,
       "firstSeenAt": 1795896639788
     },
     "1691495": {
