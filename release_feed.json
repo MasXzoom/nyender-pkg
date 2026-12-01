@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796091458182,
-  "lastWakeupAt": 1796091458182,
+  "updatedAt": 1796159671832,
+  "lastWakeupAt": 1796159671832,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -69,37 +69,38 @@
     1480665,
     372058,
     1506401,
-    1478484
+    1478484,
+    1643567
   ],
   "pendingMovies": {
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 15.4204,
+      "popularity": 16.3796,
       "firstSeenAt": 1795578197872
     },
     "656908": {
       "title": "रामायणम्",
       "releaseDate": "2026-11-06",
-      "popularity": 74.8797,
+      "popularity": 67.3335,
       "firstSeenAt": 1795578197872
     },
     "940009": {
       "title": "Ray Gunn",
       "releaseDate": "2026-12-04",
-      "popularity": 9.3739,
+      "popularity": 10.2544,
       "firstSeenAt": 1795578197872
     },
     "1003596": {
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-18",
       "popularity": 267.8189,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
       "title": "The Fox",
       "releaseDate": "2026-12-04",
-      "popularity": 5.2063,
+      "popularity": 4.7077,
       "firstSeenAt": 1795649969916
     },
     "1088548": {
@@ -123,12 +124,12 @@
     "1154730": {
       "title": "La Gradiva",
       "releaseDate": "2026-12-18",
-      "popularity": 4.5923,
+      "popularity": 4.4682,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
       "title": "Dune: Bagian Tiga",
-      "releaseDate": "2026-12-15",
+      "releaseDate": "2026-12-16",
       "popularity": 62.937,
       "firstSeenAt": 1795578197872
     },
@@ -141,13 +142,13 @@
     "1289720": {
       "title": "Pok Ame Ame",
       "releaseDate": "2026-12-10",
-      "popularity": 0.3545,
+      "popularity": 0.3411,
       "firstSeenAt": 1795578197872
     },
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 10.9208,
+      "popularity": 11.498,
       "firstSeenAt": 1795578197872
     },
     "1319525": {
@@ -162,6 +163,12 @@
       "popularity": 3.3805,
       "firstSeenAt": 1795578197872
     },
+    "1379537": {
+      "title": "The Gallerist",
+      "releaseDate": "2026-12-04",
+      "popularity": 4.2087,
+      "firstSeenAt": 1796159671832
+    },
     "1384528": {
       "title": "ஓ.ம்: ஆபரேஷன் மோல்",
       "releaseDate": "2026-11-19",
@@ -171,19 +178,19 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
-      "popularity": 7.028,
+      "popularity": 7.18,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
       "title": "Desember Jani",
       "releaseDate": "2026-12-10",
-      "popularity": 0.6756,
+      "popularity": 0.7743,
       "firstSeenAt": 1795578197872
     },
     "1402181": {
       "title": "Scene",
       "releaseDate": "2026-11-05",
-      "popularity": 33.4546,
+      "popularity": 31.0394,
       "firstSeenAt": 1795979954064
     },
     "1406492": {
@@ -195,7 +202,7 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 5.6721,
+      "popularity": 6.3376,
       "firstSeenAt": 1795578197872
     },
     "1433568": {
@@ -207,7 +214,7 @@
     "1452168": {
       "title": "Behemoth!",
       "releaseDate": "2026-12-04",
-      "popularity": 9.699,
+      "popularity": 12.639,
       "firstSeenAt": 1795578197872
     },
     "1473784": {
@@ -243,19 +250,19 @@
     "1586748": {
       "title": "Ratu Petaka",
       "releaseDate": "2026-12-03",
-      "popularity": 0.8956,
+      "popularity": 0.9677,
       "firstSeenAt": 1795578197872
     },
     "1590752": {
       "title": "Pulang Kampung",
       "releaseDate": "2026-11-26",
-      "popularity": 3.8662,
+      "popularity": 3.7393,
       "firstSeenAt": 1795833856119
     },
     "1590933": {
       "title": "汝、星のごとく",
       "releaseDate": "2026-11-27",
-      "popularity": 3.7142,
+      "popularity": 4.2144,
       "firstSeenAt": 1795616943472
     },
     "1599184": {
@@ -273,7 +280,7 @@
     "1657112": {
       "title": "Meja Tanpa Laci",
       "releaseDate": "2026-12-03",
-      "popularity": 0.409,
+      "popularity": 0.4989,
       "firstSeenAt": 1795578197872
     },
     "1690098": {
@@ -285,13 +292,13 @@
     "1691495": {
       "title": "Hajatan Setan",
       "releaseDate": "2026-12-03",
-      "popularity": 0.9012,
+      "popularity": 0.8552,
       "firstSeenAt": 1795578197872
     },
     "1718454": {
       "title": "Yang Datang dan Yang Pergi",
       "releaseDate": "2026-12-03",
-      "popularity": 0.722,
+      "popularity": 0.6057,
       "firstSeenAt": 1795578197872
     },
     "1720486": {
@@ -303,25 +310,25 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 2.2223,
+      "popularity": 2.2018,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
       "title": "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan",
       "releaseDate": "2026-12-14",
-      "popularity": 0.0289,
+      "popularity": 0.0369,
       "firstSeenAt": 1795578197872
     },
     "1771024": {
       "title": "12 Mile: Guiding the Archipelago",
       "releaseDate": "2026-12-10",
-      "popularity": 0.25,
+      "popularity": 0.2964,
       "firstSeenAt": 1795578197872
     },
     "1791250": {
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "releaseDate": "2026-12-04",
-      "popularity": 0.5041,
+      "popularity": 0.4828,
       "firstSeenAt": 1795809595324
     }
   },
