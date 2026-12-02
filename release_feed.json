@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796159671832,
-  "lastWakeupAt": 1796159671832,
+  "updatedAt": 1796230302337,
+  "lastWakeupAt": 1796230302337,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -70,19 +70,22 @@
     372058,
     1506401,
     1478484,
-    1643567
+    1643567,
+    1594516,
+    1492198,
+    1145110
   ],
   "pendingMovies": {
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 16.3796,
+      "popularity": 15.3626,
       "firstSeenAt": 1795578197872
     },
     "656908": {
       "title": "रामायणम्",
       "releaseDate": "2026-11-06",
-      "popularity": 67.3335,
+      "popularity": 62.9223,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -93,8 +96,8 @@
     },
     "1003596": {
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-18",
-      "popularity": 267.8189,
+      "releaseDate": "2026-12-16",
+      "popularity": 260.3613,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
@@ -112,26 +115,32 @@
     "1103760": {
       "title": "Hamka: Awal Mula Vol. 3",
       "releaseDate": "2026-11-19",
-      "popularity": 2.6517,
+      "popularity": 2.5593,
       "firstSeenAt": 1795578197872
     },
     "1117898": {
       "title": "The Cat in the Hat",
-      "releaseDate": "2026-10-31",
-      "popularity": 28.4222,
+      "releaseDate": "2026-11-06",
+      "popularity": 26.4702,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
       "title": "La Gradiva",
       "releaseDate": "2026-12-18",
-      "popularity": 4.4682,
+      "popularity": 5.344,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
       "title": "Dune: Bagian Tiga",
       "releaseDate": "2026-12-16",
-      "popularity": 62.937,
+      "popularity": 72.5836,
       "firstSeenAt": 1795578197872
+    },
+    "1260649": {
+      "title": "Jumanji: Open World",
+      "releaseDate": "2026-12-25",
+      "popularity": 17.1305,
+      "firstSeenAt": 1796230302337
     },
     "1287520": {
       "title": "November 1963",
@@ -142,20 +151,38 @@
     "1289720": {
       "title": "Pok Ame Ame",
       "releaseDate": "2026-12-10",
-      "popularity": 0.3411,
+      "popularity": 0.2236,
       "firstSeenAt": 1795578197872
     },
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 11.498,
+      "popularity": 12.5348,
       "firstSeenAt": 1795578197872
+    },
+    "1301248": {
+      "title": "2 Aile Arasında",
+      "releaseDate": "2026-12-03",
+      "popularity": 24.7846,
+      "firstSeenAt": 1796230302337
     },
     "1319525": {
       "title": "จีบซ้ำซ้ำ เฮนรี่จำไม่ได้",
       "releaseDate": "2026-10-23",
       "popularity": 1.979,
       "firstSeenAt": 1795616943472
+    },
+    "1370191": {
+      "title": "Tender Loving Care",
+      "releaseDate": "2026-12-11",
+      "popularity": 2.7453,
+      "firstSeenAt": 1796230302337
+    },
+    "1372443": {
+      "title": "Mr. Irrelevant",
+      "releaseDate": "2026-12-25",
+      "popularity": 5.3598,
+      "firstSeenAt": 1796230302337
     },
     "1375156": {
       "title": "उड़ता तीर",
@@ -178,38 +205,50 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
-      "popularity": 7.18,
+      "popularity": 7.9804,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
       "title": "Desember Jani",
       "releaseDate": "2026-12-10",
-      "popularity": 0.7743,
+      "popularity": 0.7287,
       "firstSeenAt": 1795578197872
     },
     "1402181": {
       "title": "Scene",
       "releaseDate": "2026-11-05",
-      "popularity": 31.0394,
+      "popularity": 31.5474,
       "firstSeenAt": 1795979954064
     },
     "1406492": {
       "title": "La venganza del Charro Negro",
       "releaseDate": "2026-10-22",
-      "popularity": 82.9525,
+      "popularity": 62.5846,
       "firstSeenAt": 1795616943472
     },
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 6.3376,
+      "popularity": 7.7662,
       "firstSeenAt": 1795578197872
+    },
+    "1421903": {
+      "title": "Werwulf",
+      "releaseDate": "2026-12-25",
+      "popularity": 11.3747,
+      "firstSeenAt": 1796230302337
     },
     "1433568": {
       "title": "粽邪4：坤蒂拉娜",
       "releaseDate": "2026-10-23",
       "popularity": 2.4304,
       "firstSeenAt": 1795578197872
+    },
+    "1437981": {
+      "title": "Coward",
+      "releaseDate": "2026-12-25",
+      "popularity": 7.7079,
+      "firstSeenAt": 1796230302337
     },
     "1452168": {
       "title": "Behemoth!",
@@ -220,7 +259,7 @@
     "1473784": {
       "title": "Bunker",
       "releaseDate": "2026-12-11",
-      "popularity": 3.7071,
+      "popularity": 3.3389,
       "firstSeenAt": 1795833856119
     },
     "1503023": {
@@ -244,7 +283,7 @@
     "1584720": {
       "title": "Recep İvedik 8: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 66.2963,
+      "popularity": 64.723,
       "firstSeenAt": 1796091458182
     },
     "1586748": {
@@ -253,16 +292,22 @@
       "popularity": 0.9677,
       "firstSeenAt": 1795578197872
     },
+    "1589636": {
+      "title": "Datang Akan Pergi",
+      "releaseDate": "2026-12-24",
+      "popularity": 0.3858,
+      "firstSeenAt": 1796230302337
+    },
     "1590752": {
       "title": "Pulang Kampung",
       "releaseDate": "2026-11-26",
-      "popularity": 3.7393,
+      "popularity": 3.6388,
       "firstSeenAt": 1795833856119
     },
     "1590933": {
       "title": "汝、星のごとく",
       "releaseDate": "2026-11-27",
-      "popularity": 4.2144,
+      "popularity": 3.9763,
       "firstSeenAt": 1795616943472
     },
     "1599184": {
@@ -271,11 +316,23 @@
       "popularity": 17.9285,
       "firstSeenAt": 1795578197872
     },
+    "1607692": {
+      "title": "5 cm: Revolusi Hati",
+      "releaseDate": "2026-12-24",
+      "popularity": 0.8139,
+      "firstSeenAt": 1796230302337
+    },
     "1618188": {
       "title": "GJLS: Berapi-Api",
       "releaseDate": "2026-11-05",
       "popularity": 1.7358,
       "firstSeenAt": 1795649969916
+    },
+    "1642283": {
+      "title": "Filosofi Teras",
+      "releaseDate": "2026-12-24",
+      "popularity": 0.6179,
+      "firstSeenAt": 1796230302337
     },
     "1657112": {
       "title": "Meja Tanpa Laci",
@@ -286,7 +343,7 @@
     "1690098": {
       "title": "Sidelined 3: End Game",
       "releaseDate": "2026-11-26",
-      "popularity": 25.5785,
+      "popularity": 24.5815,
       "firstSeenAt": 1795896639788
     },
     "1691495": {
@@ -310,19 +367,19 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 2.2018,
+      "popularity": 2.3262,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
       "title": "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan",
       "releaseDate": "2026-12-14",
-      "popularity": 0.0369,
+      "popularity": 0.0337,
       "firstSeenAt": 1795578197872
     },
     "1771024": {
       "title": "12 Mile: Guiding the Archipelago",
       "releaseDate": "2026-12-10",
-      "popularity": 0.2964,
+      "popularity": 0.2708,
       "firstSeenAt": 1795578197872
     },
     "1791250": {
@@ -333,6 +390,27 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1594516",
+      "title": "Holiday Ever After: A Disney World Wish Come True",
+      "releaseDate": "2026-11-28",
+      "quality": "hd",
+      "detectedAt": 1796230302337
+    },
+    {
+      "id": "1492198",
+      "title": "Artificial",
+      "releaseDate": "2026-12-25",
+      "quality": "cam",
+      "detectedAt": 1796230302337
+    },
+    {
+      "id": "1145110",
+      "title": "King",
+      "releaseDate": "2026-12-24",
+      "quality": "cam",
+      "detectedAt": 1796230302337
+    },
     {
       "id": "1480665",
       "title": "Quasimodo, l'âme de Paris",
