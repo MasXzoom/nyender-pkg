@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796378214280,
-  "lastWakeupAt": 1796378214280,
+  "updatedAt": 1796411404583,
+  "lastWakeupAt": 1796411404583,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -76,7 +76,8 @@
     1145110,
     1137888,
     1588626,
-    1379537
+    1379537,
+    1452168
   ],
   "pendingMovies": {
     "1581": {
@@ -247,16 +248,10 @@
       "popularity": 8.4398,
       "firstSeenAt": 1796230302337
     },
-    "1452168": {
-      "title": "Behemoth!",
-      "releaseDate": "2026-12-04",
-      "popularity": 12.639,
-      "firstSeenAt": 1795578197872
-    },
     "1473784": {
       "title": "Bunker",
       "releaseDate": "2026-12-11",
-      "popularity": 3.07,
+      "popularity": 2.8104,
       "firstSeenAt": 1795833856119
     },
     "1503023": {
@@ -337,6 +332,12 @@
       "popularity": 0.5051,
       "firstSeenAt": 1796230302337
     },
+    "1653298": {
+      "title": "ประเสริฐ",
+      "releaseDate": "2026-11-26",
+      "popularity": 18.9645,
+      "firstSeenAt": 1796411404583
+    },
     "1657112": {
       "title": "Meja Tanpa Laci",
       "releaseDate": "2026-12-03",
@@ -393,6 +394,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1452168",
+      "title": "Behemoth!",
+      "releaseDate": "2026-12-04",
+      "quality": "cam",
+      "detectedAt": 1796411404583
+    },
     {
       "id": "1379537",
       "title": "The Gallerist",
