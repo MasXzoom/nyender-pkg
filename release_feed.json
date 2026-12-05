@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796467714115,
-  "lastWakeupAt": 1796467714115,
+  "updatedAt": 1796498346951,
+  "lastWakeupAt": 1796498346951,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -77,7 +77,9 @@
     1137888,
     1588626,
     1379537,
-    1452168
+    1452168,
+    1591961,
+    1616675
   ],
   "pendingMovies": {
     "1581": {
@@ -326,6 +328,12 @@
       "popularity": 1.7358,
       "firstSeenAt": 1795649969916
     },
+    "1630464": {
+      "title": "Clarissa",
+      "releaseDate": "2026-12-11",
+      "popularity": 6.0846,
+      "firstSeenAt": 1796498346951
+    },
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
@@ -341,7 +349,7 @@
     "1653298": {
       "title": "ประเสริฐ",
       "releaseDate": "2026-11-26",
-      "popularity": 18.9645,
+      "popularity": 22.0127,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -400,6 +408,20 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1591961",
+      "title": "僕の狂ったフェミ彼女",
+      "releaseDate": "2026-12-03",
+      "quality": "hd",
+      "detectedAt": 1796498346951
+    },
+    {
+      "id": "1616675",
+      "title": "Secrets",
+      "releaseDate": "2026-11-29",
+      "quality": "hd",
+      "detectedAt": 1796498346951
+    },
     {
       "id": "1452168",
       "title": "Behemoth!",
