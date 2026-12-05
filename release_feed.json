@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796435486183,
-  "lastWakeupAt": 1796435486183,
+  "updatedAt": 1796467714115,
+  "lastWakeupAt": 1796467714115,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -83,13 +83,13 @@
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 18.6375,
+      "popularity": 18.7177,
       "firstSeenAt": 1795578197872
     },
     "656908": {
-      "title": "Ramayana: Rise of a Legend",
-      "releaseDate": "2026-11-05",
-      "popularity": 56.5202,
+      "title": "रामायणम्",
+      "releaseDate": "2026-11-06",
+      "popularity": 53.7845,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -124,14 +124,14 @@
     },
     "1117898": {
       "title": "The Cat in the Hat",
-      "releaseDate": "2026-10-31",
+      "releaseDate": "2026-11-06",
       "popularity": 28.0838,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
       "title": "La Gradiva",
       "releaseDate": "2026-12-18",
-      "popularity": 5.2051,
+      "popularity": 5.4899,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
@@ -142,7 +142,7 @@
     },
     "1260649": {
       "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-23",
+      "releaseDate": "2026-12-25",
       "popularity": 23.4598,
       "firstSeenAt": 1796230302337
     },
@@ -179,13 +179,13 @@
     "1370191": {
       "title": "Tender Loving Care",
       "releaseDate": "2026-12-11",
-      "popularity": 3.2357,
+      "popularity": 3.5453,
       "firstSeenAt": 1796230302337
     },
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 5.1306,
+      "popularity": 5.7996,
       "firstSeenAt": 1796230302337
     },
     "1375156": {
@@ -203,7 +203,7 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
-      "popularity": 8.9073,
+      "popularity": 12.6382,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -213,7 +213,7 @@
       "firstSeenAt": 1795578197872
     },
     "1402181": {
-      "title": "சீன்",
+      "title": "Scene",
       "releaseDate": "2026-11-05",
       "popularity": 83.2786,
       "firstSeenAt": 1795979954064
@@ -227,13 +227,13 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 9.7596,
+      "popularity": 10.0521,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "popularity": 12.3405,
+      "popularity": 15.4592,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -245,7 +245,7 @@
     "1437981": {
       "title": "Coward",
       "releaseDate": "2026-12-25",
-      "popularity": 8.4398,
+      "popularity": 8.2854,
       "firstSeenAt": 1796230302337
     },
     "1473784": {
@@ -335,7 +335,7 @@
     "1649403": {
       "title": "George Michael: The Faith Tour",
       "releaseDate": "2026-12-11",
-      "popularity": 2.9669,
+      "popularity": 6.5143,
       "firstSeenAt": 1796435486183
     },
     "1653298": {
