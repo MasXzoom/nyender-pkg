@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796521462408,
-  "lastWakeupAt": 1796521462408,
+  "updatedAt": 1796552910947,
+  "lastWakeupAt": 1796552910947,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -79,19 +79,20 @@
     1379537,
     1452168,
     1591961,
-    1616675
+    1616675,
+    1519780
   ],
   "pendingMovies": {
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 18.7177,
+      "popularity": 25.0942,
       "firstSeenAt": 1795578197872
     },
     "656908": {
       "title": "रामायणम्",
       "releaseDate": "2026-11-06",
-      "popularity": 53.7845,
+      "popularity": 53.5793,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -121,30 +122,30 @@
     "1103760": {
       "title": "Hamka: Awal Mula Vol. 3",
       "releaseDate": "2026-11-19",
-      "popularity": 2.4681,
+      "popularity": 2.1637,
       "firstSeenAt": 1795578197872
     },
     "1117898": {
       "title": "The Cat in the Hat",
       "releaseDate": "2026-11-06",
-      "popularity": 28.0838,
+      "popularity": 26.7485,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
       "title": "La Gradiva",
       "releaseDate": "2026-12-18",
-      "popularity": 5.4899,
+      "popularity": 6.0107,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
       "title": "Dune: Bagian Tiga",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-15",
       "popularity": 99.6618,
       "firstSeenAt": 1795578197872
     },
     "1260649": {
       "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-23",
+      "releaseDate": "2026-12-25",
       "popularity": 24.227,
       "firstSeenAt": 1796230302337
     },
@@ -163,7 +164,7 @@
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 19.4548,
+      "popularity": 17.172,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
@@ -187,7 +188,7 @@
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 5.7996,
+      "popularity": 5.4129,
       "firstSeenAt": 1796230302337
     },
     "1375156": {
@@ -205,7 +206,7 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
-      "popularity": 12.6382,
+      "popularity": 11.7677,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -215,7 +216,7 @@
       "firstSeenAt": 1795578197872
     },
     "1402181": {
-      "title": "சீன்",
+      "title": "Scene",
       "releaseDate": "2026-11-05",
       "popularity": 179.1479,
       "firstSeenAt": 1795979954064
@@ -229,13 +230,13 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 10.0521,
+      "popularity": 10.25,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "popularity": 15.4592,
+      "popularity": 14.7494,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -247,7 +248,7 @@
     "1437981": {
       "title": "Coward",
       "releaseDate": "2026-12-25",
-      "popularity": 8.2854,
+      "popularity": 8.5266,
       "firstSeenAt": 1796230302337
     },
     "1473784": {
@@ -295,19 +296,19 @@
     "1590723": {
       "title": "Laut Bercerita",
       "releaseDate": "2026-10-29",
-      "popularity": 2.4455,
+      "popularity": 2.0884,
       "firstSeenAt": 1796323893923
     },
     "1590752": {
       "title": "Pulang Kampung",
       "releaseDate": "2026-11-26",
-      "popularity": 3.3938,
+      "popularity": 3.3181,
       "firstSeenAt": 1795833856119
     },
     "1590933": {
       "title": "汝、星のごとく",
       "releaseDate": "2026-11-27",
-      "popularity": 4.4967,
+      "popularity": 4.6837,
       "firstSeenAt": 1795616943472
     },
     "1599184": {
@@ -331,7 +332,7 @@
     "1630464": {
       "title": "Clarissa",
       "releaseDate": "2026-12-11",
-      "popularity": 6.0846,
+      "popularity": 5.4703,
       "firstSeenAt": 1796498346951
     },
     "1642283": {
@@ -343,7 +344,7 @@
     "1649403": {
       "title": "George Michael: The Faith Tour",
       "releaseDate": "2026-12-11",
-      "popularity": 6.5143,
+      "popularity": 4.5147,
       "firstSeenAt": 1796435486183
     },
     "1653298": {
@@ -385,7 +386,7 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 12.2206,
+      "popularity": 14.1699,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -408,6 +409,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1519780",
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "releaseDate": "2026-12-04",
+      "quality": "hd",
+      "detectedAt": 1796552910947
+    },
     {
       "id": "1591961",
       "title": "僕の狂ったフェミ彼女",
