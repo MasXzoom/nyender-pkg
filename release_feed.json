@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796608450471,
-  "lastWakeupAt": 1796608450471,
+  "updatedAt": 1796643569348,
+  "lastWakeupAt": 1796643569348,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -81,25 +81,26 @@
     1591961,
     1616675,
     1519780,
-    1327835
+    1327835,
+    1430303
   ],
   "pendingMovies": {
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 25.0942,
+      "popularity": 35.4586,
       "firstSeenAt": 1795578197872
     },
     "656908": {
       "title": "रामायणम्",
-      "releaseDate": "2026-11-05",
+      "releaseDate": "2026-11-06",
       "popularity": 53.893,
       "firstSeenAt": 1795578197872
     },
     "940009": {
       "title": "Ray Gunn",
       "releaseDate": "2026-12-04",
-      "popularity": 49.9612,
+      "popularity": 46.1754,
       "firstSeenAt": 1795578197872
     },
     "1003596": {
@@ -123,7 +124,7 @@
     "1103760": {
       "title": "Hamka: Awal Mula Vol. 3",
       "releaseDate": "2026-11-19",
-      "popularity": 2.1637,
+      "popularity": 2.3082,
       "firstSeenAt": 1795578197872
     },
     "1117898": {
@@ -135,7 +136,7 @@
     "1154730": {
       "title": "La Gradiva",
       "releaseDate": "2026-12-18",
-      "popularity": 6.0107,
+      "popularity": 6.3327,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
@@ -146,7 +147,7 @@
     },
     "1260649": {
       "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-23",
+      "releaseDate": "2026-12-25",
       "popularity": 27.4705,
       "firstSeenAt": 1796230302337
     },
@@ -159,13 +160,13 @@
     "1289720": {
       "title": "Pok Ame Ame",
       "releaseDate": "2026-12-10",
-      "popularity": 0.3991,
+      "popularity": 0.4646,
       "firstSeenAt": 1795578197872
     },
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 17.172,
+      "popularity": 18.5631,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
@@ -189,7 +190,7 @@
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 5.4129,
+      "popularity": 6.0796,
       "firstSeenAt": 1796230302337
     },
     "1375156": {
@@ -207,17 +208,17 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
-      "popularity": 11.7677,
+      "popularity": 14.4036,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
       "title": "Desember Jani",
       "releaseDate": "2026-12-10",
-      "popularity": 1.0939,
+      "popularity": 0.869,
       "firstSeenAt": 1795578197872
     },
     "1402181": {
-      "title": "சீன்",
+      "title": "Scene",
       "releaseDate": "2026-11-05",
       "popularity": 189.9074,
       "firstSeenAt": 1795979954064
@@ -231,13 +232,13 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 10.25,
+      "popularity": 11.5669,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "popularity": 14.7494,
+      "popularity": 17.2796,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -249,7 +250,7 @@
     "1437981": {
       "title": "Coward",
       "releaseDate": "2026-12-25",
-      "popularity": 8.5266,
+      "popularity": 9.0731,
       "firstSeenAt": 1796230302337
     },
     "1473784": {
@@ -282,6 +283,12 @@
       "popularity": 44.9726,
       "firstSeenAt": 1796091458182
     },
+    "1585239": {
+      "title": "Club Kid",
+      "releaseDate": "2026-11-04",
+      "popularity": 20.1743,
+      "firstSeenAt": 1796643569348
+    },
     "1586748": {
       "title": "Ratu Petaka",
       "releaseDate": "2026-12-03",
@@ -291,25 +298,25 @@
     "1589636": {
       "title": "Datang Akan Pergi",
       "releaseDate": "2026-12-24",
-      "popularity": 1.2719,
+      "popularity": 1.1583,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
       "title": "Laut Bercerita",
       "releaseDate": "2026-10-29",
-      "popularity": 2.0884,
+      "popularity": 2.4319,
       "firstSeenAt": 1796323893923
     },
     "1590752": {
       "title": "Pulang Kampung",
       "releaseDate": "2026-11-26",
-      "popularity": 3.3181,
+      "popularity": 3.3559,
       "firstSeenAt": 1795833856119
     },
     "1590933": {
       "title": "汝、星のごとく",
       "releaseDate": "2026-11-27",
-      "popularity": 4.6837,
+      "popularity": 4.8449,
       "firstSeenAt": 1795616943472
     },
     "1599184": {
@@ -321,7 +328,7 @@
     "1607692": {
       "title": "5 cm: Revolusi Hati",
       "releaseDate": "2026-12-24",
-      "popularity": 1.1732,
+      "popularity": 0.9485,
       "firstSeenAt": 1796230302337
     },
     "1618188": {
@@ -333,19 +340,19 @@
     "1630464": {
       "title": "Clarissa",
       "releaseDate": "2026-12-11",
-      "popularity": 5.4703,
+      "popularity": 8.3565,
       "firstSeenAt": 1796498346951
     },
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 1.119,
+      "popularity": 1.1706,
       "firstSeenAt": 1796230302337
     },
     "1649403": {
       "title": "George Michael: The Faith Tour",
       "releaseDate": "2026-12-11",
-      "popularity": 4.5147,
+      "popularity": 4.3275,
       "firstSeenAt": 1796435486183
     },
     "1653298": {
@@ -387,19 +394,19 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 14.1699,
+      "popularity": 16.2621,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
       "title": "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan",
       "releaseDate": "2026-12-14",
-      "popularity": 0.1244,
+      "popularity": 0.2034,
       "firstSeenAt": 1795578197872
     },
     "1771024": {
       "title": "12 Mile: Guiding the Archipelago",
       "releaseDate": "2026-12-10",
-      "popularity": 0.4124,
+      "popularity": 0.4383,
       "firstSeenAt": 1795578197872
     },
     "1791250": {
@@ -410,6 +417,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1430303",
+      "title": "고인아파트",
+      "releaseDate": "2026-12-09",
+      "quality": "cam",
+      "detectedAt": 1796643569348
+    },
     {
       "id": "1519780",
       "title": "Diary of a Wimpy Kid Christmas: The Getaway",
