@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796584775542,
-  "lastWakeupAt": 1796584775542,
+  "updatedAt": 1796608450471,
+  "lastWakeupAt": 1796608450471,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -80,7 +80,8 @@
     1452168,
     1591961,
     1616675,
-    1519780
+    1519780,
+    1327835
   ],
   "pendingMovies": {
     "1581": {
@@ -91,8 +92,8 @@
     },
     "656908": {
       "title": "रामायणम्",
-      "releaseDate": "2026-11-06",
-      "popularity": 53.5793,
+      "releaseDate": "2026-11-05",
+      "popularity": 53.893,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -104,7 +105,7 @@
     "1003596": {
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-16",
-      "popularity": 307.1335,
+      "popularity": 314.5889,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
@@ -127,8 +128,8 @@
     },
     "1117898": {
       "title": "The Cat in the Hat",
-      "releaseDate": "2026-11-06",
-      "popularity": 26.7485,
+      "releaseDate": "2026-10-31",
+      "popularity": 28.1452,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
@@ -140,13 +141,13 @@
     "1170608": {
       "title": "Dune: Bagian Tiga",
       "releaseDate": "2026-12-15",
-      "popularity": 99.6618,
+      "popularity": 106.4951,
       "firstSeenAt": 1795578197872
     },
     "1260649": {
       "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-25",
-      "popularity": 24.227,
+      "releaseDate": "2026-12-23",
+      "popularity": 27.4705,
       "firstSeenAt": 1796230302337
     },
     "1287520": {
@@ -170,7 +171,7 @@
     "1301248": {
       "title": "2 Aile Arasında",
       "releaseDate": "2026-12-03",
-      "popularity": 239.9785,
+      "popularity": 367.4944,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -216,9 +217,9 @@
       "firstSeenAt": 1795578197872
     },
     "1402181": {
-      "title": "Scene",
+      "title": "சீன்",
       "releaseDate": "2026-11-05",
-      "popularity": 179.1479,
+      "popularity": 189.9074,
       "firstSeenAt": 1795979954064
     },
     "1406492": {
@@ -278,7 +279,7 @@
     "1584720": {
       "title": "Recep İvedik 8: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 57.1692,
+      "popularity": 44.9726,
       "firstSeenAt": 1796091458182
     },
     "1586748": {
@@ -350,7 +351,7 @@
     "1653298": {
       "title": "ประเสริฐ",
       "releaseDate": "2026-11-26",
-      "popularity": 25.6326,
+      "popularity": 29.3646,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
