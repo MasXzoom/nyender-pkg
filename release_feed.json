@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796643569348,
-  "lastWakeupAt": 1796643569348,
+  "updatedAt": 1796695684890,
+  "lastWakeupAt": 1796695684890,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -88,13 +88,13 @@
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 35.4586,
+      "popularity": 33.9475,
       "firstSeenAt": 1795578197872
     },
     "656908": {
       "title": "रामायणम्",
-      "releaseDate": "2026-11-06",
-      "popularity": 53.893,
+      "releaseDate": "2026-11-05",
+      "popularity": 55.3278,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -105,8 +105,8 @@
     },
     "1003596": {
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
-      "popularity": 314.5889,
+      "releaseDate": "2026-12-18",
+      "popularity": 332.1179,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
@@ -130,25 +130,25 @@
     "1117898": {
       "title": "The Cat in the Hat",
       "releaseDate": "2026-10-31",
-      "popularity": 28.1452,
+      "popularity": 28.8202,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
       "title": "La Gradiva",
       "releaseDate": "2026-12-18",
-      "popularity": 6.3327,
+      "popularity": 5.9254,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
-      "title": "Dune: Bagian Tiga",
-      "releaseDate": "2026-12-15",
-      "popularity": 106.4951,
+      "title": "Dune: Part Three",
+      "releaseDate": "2026-12-18",
+      "popularity": 110.9755,
       "firstSeenAt": 1795578197872
     },
     "1260649": {
       "title": "Jumanji: Open World",
       "releaseDate": "2026-12-25",
-      "popularity": 27.4705,
+      "popularity": 25.9013,
       "firstSeenAt": 1796230302337
     },
     "1287520": {
@@ -166,13 +166,13 @@
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 18.5631,
+      "popularity": 19.6374,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "releaseDate": "2026-12-03",
-      "popularity": 367.4944,
+      "popularity": 470.9302,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -190,7 +190,7 @@
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 6.0796,
+      "popularity": 7.0366,
       "firstSeenAt": 1796230302337
     },
     "1375156": {
@@ -210,6 +210,12 @@
       "releaseDate": "2026-12-11",
       "popularity": 14.4036,
       "firstSeenAt": 1795578197872
+    },
+    "1395627": {
+      "title": "వృషకర్మ",
+      "releaseDate": "2026-12-03",
+      "popularity": 27.6299,
+      "firstSeenAt": 1796695684890
     },
     "1398505": {
       "title": "Desember Jani",
@@ -232,13 +238,13 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 11.5669,
+      "popularity": 13.6916,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "popularity": 17.2796,
+      "popularity": 15.5861,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -280,7 +286,7 @@
     "1584720": {
       "title": "Recep İvedik 8: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 44.9726,
+      "popularity": 35.4545,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
@@ -340,7 +346,7 @@
     "1630464": {
       "title": "Clarissa",
       "releaseDate": "2026-12-11",
-      "popularity": 8.3565,
+      "popularity": 7.1921,
       "firstSeenAt": 1796498346951
     },
     "1642283": {
@@ -352,13 +358,13 @@
     "1649403": {
       "title": "George Michael: The Faith Tour",
       "releaseDate": "2026-12-11",
-      "popularity": 4.3275,
+      "popularity": 4.3736,
       "firstSeenAt": 1796435486183
     },
     "1653298": {
       "title": "ประเสริฐ",
       "releaseDate": "2026-11-26",
-      "popularity": 29.3646,
+      "popularity": 54.9974,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -414,6 +420,18 @@
       "releaseDate": "2026-12-04",
       "popularity": 0.4828,
       "firstSeenAt": 1795809595324
+    },
+    "1796104": {
+      "title": "Omega",
+      "releaseDate": "2026-10-29",
+      "popularity": 22.3792,
+      "firstSeenAt": 1796695684890
+    },
+    "1862005": {
+      "title": "Where Fireflies Gather",
+      "releaseDate": "2026-12-11",
+      "popularity": 0.026,
+      "firstSeenAt": 1796695684890
     }
   },
   "recentDrops": [
