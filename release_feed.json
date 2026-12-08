@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796695684890,
-  "lastWakeupAt": 1796695684890,
+  "updatedAt": 1796735965197,
+  "lastWakeupAt": 1796735965197,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -93,19 +93,19 @@
     },
     "656908": {
       "title": "रामायणम्",
-      "releaseDate": "2026-11-05",
+      "releaseDate": "2026-11-06",
       "popularity": 55.3278,
       "firstSeenAt": 1795578197872
     },
     "940009": {
       "title": "Ray Gunn",
       "releaseDate": "2026-12-04",
-      "popularity": 46.1754,
+      "popularity": 41.3354,
       "firstSeenAt": 1795578197872
     },
     "1003596": {
       "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-16",
       "popularity": 332.1179,
       "firstSeenAt": 1795578197872
     },
@@ -140,8 +140,8 @@
       "firstSeenAt": 1795616943472
     },
     "1170608": {
-      "title": "Dune: Part Three",
-      "releaseDate": "2026-12-18",
+      "title": "Dune: Bagian Tiga",
+      "releaseDate": "2026-12-15",
       "popularity": 110.9755,
       "firstSeenAt": 1795578197872
     },
@@ -160,7 +160,7 @@
     "1289720": {
       "title": "Pok Ame Ame",
       "releaseDate": "2026-12-10",
-      "popularity": 0.4646,
+      "popularity": 0.5381,
       "firstSeenAt": 1795578197872
     },
     "1300926": {
@@ -208,7 +208,7 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
-      "popularity": 14.4036,
+      "popularity": 15.8159,
       "firstSeenAt": 1795578197872
     },
     "1395627": {
@@ -220,13 +220,13 @@
     "1398505": {
       "title": "Desember Jani",
       "releaseDate": "2026-12-10",
-      "popularity": 0.869,
+      "popularity": 1.1902,
       "firstSeenAt": 1795578197872
     },
     "1402181": {
       "title": "Scene",
       "releaseDate": "2026-11-05",
-      "popularity": 189.9074,
+      "popularity": 189.8062,
       "firstSeenAt": 1795979954064
     },
     "1406492": {
@@ -256,7 +256,7 @@
     "1437981": {
       "title": "Coward",
       "releaseDate": "2026-12-25",
-      "popularity": 9.0731,
+      "popularity": 9.7131,
       "firstSeenAt": 1796230302337
     },
     "1473784": {
@@ -304,25 +304,25 @@
     "1589636": {
       "title": "Datang Akan Pergi",
       "releaseDate": "2026-12-24",
-      "popularity": 1.1583,
+      "popularity": 1.2245,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
       "title": "Laut Bercerita",
       "releaseDate": "2026-10-29",
-      "popularity": 2.4319,
+      "popularity": 2.2663,
       "firstSeenAt": 1796323893923
     },
     "1590752": {
       "title": "Pulang Kampung",
       "releaseDate": "2026-11-26",
-      "popularity": 3.3559,
+      "popularity": 3.052,
       "firstSeenAt": 1795833856119
     },
     "1590933": {
       "title": "汝、星のごとく",
       "releaseDate": "2026-11-27",
-      "popularity": 4.8449,
+      "popularity": 4.6396,
       "firstSeenAt": 1795616943472
     },
     "1599184": {
@@ -334,7 +334,7 @@
     "1607692": {
       "title": "5 cm: Revolusi Hati",
       "releaseDate": "2026-12-24",
-      "popularity": 0.9485,
+      "popularity": 1.1109,
       "firstSeenAt": 1796230302337
     },
     "1618188": {
@@ -352,7 +352,7 @@
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 1.1706,
+      "popularity": 1.2663,
       "firstSeenAt": 1796230302337
     },
     "1649403": {
@@ -400,19 +400,19 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 16.2621,
+      "popularity": 17.956,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
       "title": "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan",
       "releaseDate": "2026-12-14",
-      "popularity": 0.2034,
+      "popularity": 0.104,
       "firstSeenAt": 1795578197872
     },
     "1771024": {
       "title": "12 Mile: Guiding the Archipelago",
       "releaseDate": "2026-12-10",
-      "popularity": 0.4383,
+      "popularity": 0.4628,
       "firstSeenAt": 1795578197872
     },
     "1791250": {
@@ -430,7 +430,7 @@
     "1862005": {
       "title": "Where Fireflies Gather",
       "releaseDate": "2026-12-11",
-      "popularity": 0.026,
+      "popularity": 0.2652,
       "firstSeenAt": 1796695684890
     }
   },
