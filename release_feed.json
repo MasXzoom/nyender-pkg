@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796735965197,
-  "lastWakeupAt": 1796735965197,
+  "updatedAt": 1796777205457,
+  "lastWakeupAt": 1796777205457,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -82,7 +82,9 @@
     1616675,
     1519780,
     1327835,
-    1430303
+    1430303,
+    1433583,
+    1620313
   ],
   "pendingMovies": {
     "1581": {
@@ -93,8 +95,8 @@
     },
     "656908": {
       "title": "रामायणम्",
-      "releaseDate": "2026-11-06",
-      "popularity": 55.3278,
+      "releaseDate": "2026-11-05",
+      "popularity": 57.2818,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -106,7 +108,7 @@
     "1003596": {
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-16",
-      "popularity": 332.1179,
+      "popularity": 336.7208,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
@@ -130,12 +132,12 @@
     "1117898": {
       "title": "The Cat in the Hat",
       "releaseDate": "2026-10-31",
-      "popularity": 28.8202,
+      "popularity": 27.9759,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
       "title": "La Gradiva",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-09",
       "popularity": 5.9254,
       "firstSeenAt": 1795616943472
     },
@@ -147,8 +149,8 @@
     },
     "1260649": {
       "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-25",
-      "popularity": 25.9013,
+      "releaseDate": "2026-12-23",
+      "popularity": 26.8578,
       "firstSeenAt": 1796230302337
     },
     "1287520": {
@@ -172,7 +174,7 @@
     "1301248": {
       "title": "2 Aile Arasında",
       "releaseDate": "2026-12-03",
-      "popularity": 470.9302,
+      "popularity": 416.7395,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -184,7 +186,7 @@
     "1370191": {
       "title": "Tender Loving Care",
       "releaseDate": "2026-12-11",
-      "popularity": 3.5453,
+      "popularity": 4.8371,
       "firstSeenAt": 1796230302337
     },
     "1372443": {
@@ -205,6 +207,12 @@
       "popularity": 26.7831,
       "firstSeenAt": 1795578197872
     },
+    "1391021": {
+      "title": "欢迎来龙餐馆",
+      "releaseDate": "2026-12-09",
+      "popularity": 12.8874,
+      "firstSeenAt": 1796777205457
+    },
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2026-12-11",
@@ -214,7 +222,7 @@
     "1395627": {
       "title": "వృషకర్మ",
       "releaseDate": "2026-12-03",
-      "popularity": 27.6299,
+      "popularity": 26.7903,
       "firstSeenAt": 1796695684890
     },
     "1398505": {
@@ -286,13 +294,13 @@
     "1584720": {
       "title": "Recep İvedik 8: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 35.4545,
+      "popularity": 31.1433,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
       "title": "Club Kid",
       "releaseDate": "2026-11-04",
-      "popularity": 20.1743,
+      "popularity": 21.8718,
       "firstSeenAt": 1796643569348
     },
     "1586748": {
@@ -364,7 +372,7 @@
     "1653298": {
       "title": "ประเสริฐ",
       "releaseDate": "2026-11-26",
-      "popularity": 54.9974,
+      "popularity": 83.1338,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -424,7 +432,7 @@
     "1796104": {
       "title": "Omega",
       "releaseDate": "2026-10-29",
-      "popularity": 22.3792,
+      "popularity": 21.388,
       "firstSeenAt": 1796695684890
     },
     "1862005": {
@@ -432,9 +440,22 @@
       "releaseDate": "2026-12-11",
       "popularity": 0.2652,
       "firstSeenAt": 1796695684890
+    },
+    "1862684": {
+      "title": "SCHATZI",
+      "releaseDate": "2026-12-15",
+      "popularity": 0.453,
+      "firstSeenAt": 1796777205457
     }
   },
   "recentDrops": [
+    {
+      "id": "1620313",
+      "title": "黒牢城",
+      "releaseDate": "2026-12-04",
+      "quality": "hd",
+      "detectedAt": 1796777205457
+    },
     {
       "id": "1430303",
       "title": "고인아파트",
