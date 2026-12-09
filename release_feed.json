@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796777205457,
-  "lastWakeupAt": 1796777205457,
+  "updatedAt": 1796820697934,
+  "lastWakeupAt": 1796820697934,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -84,25 +84,26 @@
     1327835,
     1430303,
     1433583,
-    1620313
+    1620313,
+    1494621
   ],
   "pendingMovies": {
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 33.9475,
+      "popularity": 36.1007,
       "firstSeenAt": 1795578197872
     },
     "656908": {
       "title": "रामायणम्",
-      "releaseDate": "2026-11-05",
+      "releaseDate": "2026-11-06",
       "popularity": 57.2818,
       "firstSeenAt": 1795578197872
     },
     "940009": {
       "title": "Ray Gunn",
       "releaseDate": "2026-12-04",
-      "popularity": 41.3354,
+      "popularity": 41.0555,
       "firstSeenAt": 1795578197872
     },
     "1003596": {
@@ -137,21 +138,27 @@
     },
     "1154730": {
       "title": "La Gradiva",
-      "releaseDate": "2026-12-09",
-      "popularity": 5.9254,
+      "releaseDate": "2026-12-18",
+      "popularity": 5.8429,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
       "title": "Dune: Bagian Tiga",
       "releaseDate": "2026-12-15",
-      "popularity": 110.9755,
+      "popularity": 110.4682,
       "firstSeenAt": 1795578197872
     },
     "1260649": {
       "title": "Jumanji: Open World",
-      "releaseDate": "2026-12-23",
+      "releaseDate": "2026-12-25",
       "popularity": 26.8578,
       "firstSeenAt": 1796230302337
+    },
+    "1286030": {
+      "title": "Apophis 2029",
+      "releaseDate": "2026-12-30",
+      "popularity": 1.5773,
+      "firstSeenAt": 1796820697934
     },
     "1287520": {
       "title": "November 1963",
@@ -168,7 +175,7 @@
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 19.6374,
+      "popularity": 20.2554,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
@@ -186,13 +193,13 @@
     "1370191": {
       "title": "Tender Loving Care",
       "releaseDate": "2026-12-11",
-      "popularity": 4.8371,
+      "popularity": 5.6148,
       "firstSeenAt": 1796230302337
     },
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 7.0366,
+      "popularity": 7.6933,
       "firstSeenAt": 1796230302337
     },
     "1375156": {
@@ -200,6 +207,12 @@
       "releaseDate": "2026-10-23",
       "popularity": 3.3805,
       "firstSeenAt": 1795578197872
+    },
+    "1380163": {
+      "title": "Pendulum",
+      "releaseDate": "2027-01-01",
+      "popularity": 2.6439,
+      "firstSeenAt": 1796820697934
     },
     "1384528": {
       "title": "ஓ.ம்: ஆபரேஷன் மோல்",
@@ -210,7 +223,7 @@
     "1391021": {
       "title": "欢迎来龙餐馆",
       "releaseDate": "2026-12-09",
-      "popularity": 12.8874,
+      "popularity": 13.569,
       "firstSeenAt": 1796777205457
     },
     "1391239": {
@@ -234,7 +247,7 @@
     "1402181": {
       "title": "Scene",
       "releaseDate": "2026-11-05",
-      "popularity": 189.8062,
+      "popularity": 175.1088,
       "firstSeenAt": 1795979954064
     },
     "1406492": {
@@ -252,7 +265,7 @@
     "1421903": {
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "popularity": 15.5861,
+      "popularity": 17.3762,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -264,7 +277,7 @@
     "1437981": {
       "title": "Coward",
       "releaseDate": "2026-12-25",
-      "popularity": 9.7131,
+      "popularity": 10.9171,
       "firstSeenAt": 1796230302337
     },
     "1473784": {
@@ -312,7 +325,7 @@
     "1589636": {
       "title": "Datang Akan Pergi",
       "releaseDate": "2026-12-24",
-      "popularity": 1.2245,
+      "popularity": 1.1172,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
@@ -333,16 +346,34 @@
       "popularity": 4.6396,
       "firstSeenAt": 1795616943472
     },
+    "1596276": {
+      "title": "To Hold a Mountain",
+      "releaseDate": "2026-12-16",
+      "popularity": 1.3734,
+      "firstSeenAt": 1796820697934
+    },
+    "1597242": {
+      "title": "Cameron Winter at Carnegie Hall",
+      "releaseDate": "2026-11-20",
+      "popularity": 2.2018,
+      "firstSeenAt": 1796820697934
+    },
     "1599184": {
       "title": "斗破苍穹剧场版：双帝之战",
       "releaseDate": "2026-11-22",
       "popularity": 17.9285,
       "firstSeenAt": 1795578197872
     },
+    "1605869": {
+      "title": "Beneran Horor",
+      "releaseDate": "2026-12-31",
+      "popularity": 0.4587,
+      "firstSeenAt": 1796820697934
+    },
     "1607692": {
       "title": "5 cm: Revolusi Hati",
       "releaseDate": "2026-12-24",
-      "popularity": 1.1109,
+      "popularity": 1.1478,
       "firstSeenAt": 1796230302337
     },
     "1618188": {
@@ -360,7 +391,7 @@
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 1.2663,
+      "popularity": 1.3753,
       "firstSeenAt": 1796230302337
     },
     "1649403": {
@@ -393,6 +424,12 @@
       "popularity": 0.8552,
       "firstSeenAt": 1795578197872
     },
+    "1716448": {
+      "title": "The Poolrooms",
+      "releaseDate": "2026-12-25",
+      "popularity": 2.5811,
+      "firstSeenAt": 1796820697934
+    },
     "1718454": {
       "title": "Yang Datang dan Yang Pergi",
       "releaseDate": "2026-12-03",
@@ -405,10 +442,16 @@
       "popularity": 9.7102,
       "firstSeenAt": 1795578197872
     },
+    "1726370": {
+      "title": "The Greatest Showdown",
+      "releaseDate": "2026-12-22",
+      "popularity": 2.1974,
+      "firstSeenAt": 1796820697934
+    },
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 17.956,
+      "popularity": 18.4977,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -435,6 +478,18 @@
       "popularity": 21.388,
       "firstSeenAt": 1796695684890
     },
+    "1811931": {
+      "title": "Ben dan Memori Akhir Musim Panas",
+      "releaseDate": "2027-01-01",
+      "popularity": 0.4468,
+      "firstSeenAt": 1796820697934
+    },
+    "1826761": {
+      "title": "Bad Medicine",
+      "releaseDate": "2026-12-16",
+      "popularity": 2.0575,
+      "firstSeenAt": 1796820697934
+    },
     "1862005": {
       "title": "Where Fireflies Gather",
       "releaseDate": "2026-12-11",
@@ -449,6 +504,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1494621",
+      "title": "Dada",
+      "releaseDate": "2026-12-24",
+      "quality": "cam",
+      "detectedAt": 1796820697934
+    },
     {
       "id": "1620313",
       "title": "黒牢城",
