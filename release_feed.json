@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796820697934,
-  "lastWakeupAt": 1796820697934,
+  "updatedAt": 1796875997555,
+  "lastWakeupAt": 1796875997555,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -85,13 +85,14 @@
     1430303,
     1433583,
     1620313,
-    1494621
+    1494621,
+    1287520
   ],
   "pendingMovies": {
     "1581": {
       "title": "The Holiday",
       "releaseDate": "2006-12-08",
-      "popularity": 36.1007,
+      "popularity": 38.0873,
       "firstSeenAt": 1795578197872
     },
     "656908": {
@@ -103,13 +104,13 @@
     "940009": {
       "title": "Ray Gunn",
       "releaseDate": "2026-12-04",
-      "popularity": 41.0555,
+      "popularity": 38.0938,
       "firstSeenAt": 1795578197872
     },
     "1003596": {
       "title": "Avengers: Doomsday",
       "releaseDate": "2026-12-16",
-      "popularity": 336.7208,
+      "popularity": 337.9797,
       "firstSeenAt": 1795578197872
     },
     "1045968": {
@@ -133,38 +134,32 @@
     "1117898": {
       "title": "The Cat in the Hat",
       "releaseDate": "2026-10-31",
-      "popularity": 27.9759,
+      "popularity": 26.5634,
       "firstSeenAt": 1795578197872
     },
     "1154730": {
       "title": "La Gradiva",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-09",
       "popularity": 5.8429,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
       "title": "Dune: Bagian Tiga",
       "releaseDate": "2026-12-15",
-      "popularity": 110.4682,
+      "popularity": 116.9149,
       "firstSeenAt": 1795578197872
     },
     "1260649": {
       "title": "Jumanji: Open World",
       "releaseDate": "2026-12-25",
-      "popularity": 26.8578,
+      "popularity": 25.9202,
       "firstSeenAt": 1796230302337
     },
     "1286030": {
       "title": "Apophis 2029",
       "releaseDate": "2026-12-30",
-      "popularity": 1.5773,
+      "popularity": 1.3115,
       "firstSeenAt": 1796820697934
-    },
-    "1287520": {
-      "title": "November 1963",
-      "releaseDate": "2026-12-04",
-      "popularity": 3.9525,
-      "firstSeenAt": 1795578197872
     },
     "1289720": {
       "title": "Pok Ame Ame",
@@ -175,13 +170,13 @@
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 20.2554,
+      "popularity": 19.7047,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "releaseDate": "2026-12-03",
-      "popularity": 416.7395,
+      "popularity": 386.8582,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -193,13 +188,13 @@
     "1370191": {
       "title": "Tender Loving Care",
       "releaseDate": "2026-12-11",
-      "popularity": 5.6148,
+      "popularity": 5.1296,
       "firstSeenAt": 1796230302337
     },
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 7.6933,
+      "popularity": 7.4485,
       "firstSeenAt": 1796230302337
     },
     "1375156": {
@@ -211,7 +206,7 @@
     "1380163": {
       "title": "Pendulum",
       "releaseDate": "2027-01-01",
-      "popularity": 2.6439,
+      "popularity": 2.6667,
       "firstSeenAt": 1796820697934
     },
     "1384528": {
@@ -235,7 +230,7 @@
     "1395627": {
       "title": "వృషకర్మ",
       "releaseDate": "2026-12-03",
-      "popularity": 26.7903,
+      "popularity": 26.6107,
       "firstSeenAt": 1796695684890
     },
     "1398505": {
@@ -247,7 +242,7 @@
     "1402181": {
       "title": "Scene",
       "releaseDate": "2026-11-05",
-      "popularity": 175.1088,
+      "popularity": 168.1956,
       "firstSeenAt": 1795979954064
     },
     "1406492": {
@@ -265,7 +260,7 @@
     "1421903": {
       "title": "Werwulf",
       "releaseDate": "2026-12-25",
-      "popularity": 17.3762,
+      "popularity": 16.4236,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -277,7 +272,7 @@
     "1437981": {
       "title": "Coward",
       "releaseDate": "2026-12-25",
-      "popularity": 10.9171,
+      "popularity": 11.2011,
       "firstSeenAt": 1796230302337
     },
     "1473784": {
@@ -307,13 +302,13 @@
     "1584720": {
       "title": "Recep İvedik 8: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 31.1433,
+      "popularity": 29.3906,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
       "title": "Club Kid",
       "releaseDate": "2026-11-04",
-      "popularity": 21.8718,
+      "popularity": 19.7402,
       "firstSeenAt": 1796643569348
     },
     "1586748": {
@@ -325,7 +320,7 @@
     "1589636": {
       "title": "Datang Akan Pergi",
       "releaseDate": "2026-12-24",
-      "popularity": 1.1172,
+      "popularity": 1.1659,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
@@ -349,13 +344,13 @@
     "1596276": {
       "title": "To Hold a Mountain",
       "releaseDate": "2026-12-16",
-      "popularity": 1.3734,
+      "popularity": 1.5487,
       "firstSeenAt": 1796820697934
     },
     "1597242": {
       "title": "Cameron Winter at Carnegie Hall",
       "releaseDate": "2026-11-20",
-      "popularity": 2.2018,
+      "popularity": 2.3034,
       "firstSeenAt": 1796820697934
     },
     "1599184": {
@@ -367,13 +362,13 @@
     "1605869": {
       "title": "Beneran Horor",
       "releaseDate": "2026-12-31",
-      "popularity": 0.4587,
+      "popularity": 0.5999,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
       "title": "5 cm: Revolusi Hati",
       "releaseDate": "2026-12-24",
-      "popularity": 1.1478,
+      "popularity": 1.0999,
       "firstSeenAt": 1796230302337
     },
     "1618188": {
@@ -391,7 +386,7 @@
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 1.3753,
+      "popularity": 2.0325,
       "firstSeenAt": 1796230302337
     },
     "1649403": {
@@ -403,7 +398,7 @@
     "1653298": {
       "title": "ประเสริฐ",
       "releaseDate": "2026-11-26",
-      "popularity": 83.1338,
+      "popularity": 82.243,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -423,6 +418,18 @@
       "releaseDate": "2026-12-03",
       "popularity": 0.8552,
       "firstSeenAt": 1795578197872
+    },
+    "1697911": {
+      "title": "Drummer Boy",
+      "releaseDate": "2026-11-05",
+      "popularity": 25.9815,
+      "firstSeenAt": 1796875997555
+    },
+    "1711282": {
+      "title": "wyrdo",
+      "releaseDate": "2026-12-25",
+      "popularity": 1.0896,
+      "firstSeenAt": 1796875997555
     },
     "1716448": {
       "title": "The Poolrooms",
@@ -445,7 +452,7 @@
     "1726370": {
       "title": "The Greatest Showdown",
       "releaseDate": "2026-12-22",
-      "popularity": 2.1974,
+      "popularity": 2.0355,
       "firstSeenAt": 1796820697934
     },
     "1732866": {
@@ -466,6 +473,18 @@
       "popularity": 0.4628,
       "firstSeenAt": 1795578197872
     },
+    "1779922": {
+      "title": "Tarian Iblis",
+      "releaseDate": "2026-12-16",
+      "popularity": 0.4006,
+      "firstSeenAt": 1796875997555
+    },
+    "1782294": {
+      "title": "Duren (Duda Keren)",
+      "releaseDate": "2026-12-17",
+      "popularity": 0.2243,
+      "firstSeenAt": 1796875997555
+    },
     "1791250": {
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "releaseDate": "2026-12-04",
@@ -475,19 +494,19 @@
     "1796104": {
       "title": "Omega",
       "releaseDate": "2026-10-29",
-      "popularity": 21.388,
+      "popularity": 24.9518,
       "firstSeenAt": 1796695684890
     },
     "1811931": {
       "title": "Ben dan Memori Akhir Musim Panas",
       "releaseDate": "2027-01-01",
-      "popularity": 0.4468,
+      "popularity": 0.3711,
       "firstSeenAt": 1796820697934
     },
     "1826761": {
       "title": "Bad Medicine",
       "releaseDate": "2026-12-16",
-      "popularity": 2.0575,
+      "popularity": 2.2152,
       "firstSeenAt": 1796820697934
     },
     "1862005": {
@@ -504,6 +523,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1287520",
+      "title": "November 1963",
+      "releaseDate": "2026-12-04",
+      "quality": "cam",
+      "detectedAt": 1796875997555
+    },
     {
       "id": "1494621",
       "title": "Dada",
