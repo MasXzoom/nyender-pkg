@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1796875997555,
-  "lastWakeupAt": 1796875997555,
+  "updatedAt": 1796932108551,
+  "lastWakeupAt": 1796932108551,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -98,7 +98,7 @@
     "656908": {
       "title": "रामायणम्",
       "releaseDate": "2026-11-06",
-      "popularity": 57.2818,
+      "popularity": 52.3149,
       "firstSeenAt": 1795578197872
     },
     "940009": {
@@ -139,8 +139,8 @@
     },
     "1154730": {
       "title": "La Gradiva",
-      "releaseDate": "2026-12-09",
-      "popularity": 5.8429,
+      "releaseDate": "2026-12-18",
+      "popularity": 5.4122,
       "firstSeenAt": 1795616943472
     },
     "1170608": {
@@ -218,7 +218,7 @@
     "1391021": {
       "title": "欢迎来龙餐馆",
       "releaseDate": "2026-12-09",
-      "popularity": 13.569,
+      "popularity": 13.3893,
       "firstSeenAt": 1796777205457
     },
     "1391239": {
@@ -458,7 +458,7 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 18.4977,
+      "popularity": 18.0805,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -479,11 +479,23 @@
       "popularity": 0.4006,
       "firstSeenAt": 1796875997555
     },
+    "1781629": {
+      "title": "Cinta Gokil",
+      "releaseDate": "2026-12-16",
+      "popularity": 0.3553,
+      "firstSeenAt": 1796932108551
+    },
     "1782294": {
       "title": "Duren (Duda Keren)",
       "releaseDate": "2026-12-17",
       "popularity": 0.2243,
       "firstSeenAt": 1796875997555
+    },
+    "1787111": {
+      "title": "Dosa Pelakor",
+      "releaseDate": "2026-12-17",
+      "popularity": 0.938,
+      "firstSeenAt": 1796932108551
     },
     "1791250": {
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
@@ -520,6 +532,18 @@
       "releaseDate": "2026-12-15",
       "popularity": 0.453,
       "firstSeenAt": 1796777205457
+    },
+    "1874599": {
+      "title": "Hidupku Untuk Maafmu",
+      "releaseDate": "2026-12-17",
+      "popularity": 0,
+      "firstSeenAt": 1796932108551
+    },
+    "1874646": {
+      "title": "Cinta Seusai Senja",
+      "releaseDate": "2026-12-16",
+      "popularity": 0,
+      "firstSeenAt": 1796932108551
     }
   },
   "recentDrops": [
