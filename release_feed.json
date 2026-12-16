@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797434994157,
-  "lastWakeupAt": 1797434994157,
+  "updatedAt": 1797462523951,
+  "lastWakeupAt": 1797462523951,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -117,7 +117,9 @@
     1170608,
     1375156,
     1151265,
-    1559982
+    1559982,
+    1458099,
+    1379486
   ],
   "pendingMovies": {
     "1029639": {
@@ -252,12 +254,6 @@
       "popularity": 12.7964,
       "firstSeenAt": 1796230302337
     },
-    "1458099": {
-      "title": "The Only Living Pickpocket in New York",
-      "releaseDate": "2026-10-16",
-      "popularity": 34.0496,
-      "firstSeenAt": 1797396085608
-    },
     "1473784": {
       "title": "Bunker",
       "releaseDate": "2026-12-11",
@@ -353,6 +349,12 @@
       "releaseDate": "2026-12-18",
       "popularity": 3.822,
       "firstSeenAt": 1796498346951
+    },
+    "1632665": {
+      "title": "January 12 Vidudala",
+      "releaseDate": "2027-01-12",
+      "popularity": 1.7063,
+      "firstSeenAt": 1797462523951
     },
     "1642283": {
       "title": "Filosofi Teras",
@@ -518,6 +520,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1458099",
+      "title": "The Only Living Pickpocket in New York",
+      "releaseDate": "2026-10-16",
+      "quality": "hd",
+      "detectedAt": 1797462523951
+    },
     {
       "id": "1170608",
       "title": "Dune: Bagian Tiga",
@@ -718,13 +727,6 @@
       "id": "1591961",
       "title": "僕の狂ったフェミ彼女",
       "releaseDate": "2026-12-03",
-      "quality": "hd",
-      "detectedAt": 1796498346951
-    },
-    {
-      "id": "1616675",
-      "title": "Secrets",
-      "releaseDate": "2026-11-29",
       "quality": "hd",
       "detectedAt": 1796498346951
     }
