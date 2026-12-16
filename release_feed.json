@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797396085608,
-  "lastWakeupAt": 1797396085608,
+  "updatedAt": 1797434994157,
+  "lastWakeupAt": 1797434994157,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -113,9 +113,19 @@
     1690098,
     1391021,
     1154730,
-    1045968
+    1045968,
+    1170608,
+    1375156,
+    1151265,
+    1559982
   ],
   "pendingMovies": {
+    "1029639": {
+      "title": "Billy Knight",
+      "releaseDate": "2027-01-08",
+      "popularity": 1.6241,
+      "firstSeenAt": 1797434994157
+    },
     "1103760": {
       "title": "Hamka: Awal Mula Vol. 3",
       "releaseDate": "2026-11-19",
@@ -126,12 +136,6 @@
       "title": "The Cat in the Hat",
       "releaseDate": "2026-10-31",
       "popularity": 22.8747,
-      "firstSeenAt": 1795578197872
-    },
-    "1170608": {
-      "title": "Dune: Bagian Tiga",
-      "releaseDate": "2026-12-15",
-      "popularity": 313.0291,
       "firstSeenAt": 1795578197872
     },
     "1214368": {
@@ -157,6 +161,12 @@
       "releaseDate": "2026-12-30",
       "popularity": 1.4662,
       "firstSeenAt": 1796820697934
+    },
+    "1287365": {
+      "title": "The Liberation",
+      "releaseDate": "2026-11-06",
+      "popularity": 2.9189,
+      "firstSeenAt": 1797434994157
     },
     "1289720": {
       "title": "Pok Ame Ame",
@@ -194,16 +204,10 @@
       "popularity": 8.4228,
       "firstSeenAt": 1796230302337
     },
-    "1375156": {
-      "title": "उड़ता तीर",
-      "releaseDate": "2026-10-23",
-      "popularity": 3.3805,
-      "firstSeenAt": 1795578197872
-    },
     "1380163": {
       "title": "Pendulum",
       "releaseDate": "2027-01-01",
-      "popularity": 2.6696,
+      "popularity": 2.5866,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
@@ -227,7 +231,7 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 34.907,
+      "popularity": 36.1126,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
@@ -353,7 +357,7 @@
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 1.9024,
+      "popularity": 1.842,
       "firstSeenAt": 1796230302337
     },
     "1649403": {
@@ -373,6 +377,12 @@
       "releaseDate": "2026-12-03",
       "popularity": 0.4989,
       "firstSeenAt": 1795578197872
+    },
+    "1666864": {
+      "title": "Rehearsals for a Revolution",
+      "releaseDate": "2027-01-08",
+      "popularity": 1.728,
+      "firstSeenAt": 1797434994157
     },
     "1691495": {
       "title": "Hajatan Setan",
@@ -508,6 +518,34 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1170608",
+      "title": "Dune: Bagian Tiga",
+      "releaseDate": "2026-12-15",
+      "quality": "cam",
+      "detectedAt": 1797434994157
+    },
+    {
+      "id": "1375156",
+      "title": "Udta Teer",
+      "releaseDate": "2026-10-23",
+      "quality": "cam",
+      "detectedAt": 1797434994158
+    },
+    {
+      "id": "1151265",
+      "title": "Cloud Girl",
+      "releaseDate": "2027-01-08",
+      "quality": "cam",
+      "detectedAt": 1797434994159
+    },
+    {
+      "id": "1559982",
+      "title": "Give Me Some Sugah",
+      "releaseDate": "2026-12-16",
+      "quality": "hd",
+      "detectedAt": 1797434994160
+    },
     {
       "id": "1003596",
       "title": "Avengers: Doomsday",
@@ -689,34 +727,6 @@
       "releaseDate": "2026-11-29",
       "quality": "hd",
       "detectedAt": 1796498346951
-    },
-    {
-      "id": "1452168",
-      "title": "Behemoth!",
-      "releaseDate": "2026-12-04",
-      "quality": "cam",
-      "detectedAt": 1796411404583
-    },
-    {
-      "id": "1379537",
-      "title": "The Gallerist",
-      "releaseDate": "2026-12-04",
-      "quality": "hd",
-      "detectedAt": 1796378214280
-    },
-    {
-      "id": "1137888",
-      "title": "The Man with the Bag",
-      "releaseDate": "2026-12-02",
-      "quality": "hd",
-      "detectedAt": 1796323893923
-    },
-    {
-      "id": "1588626",
-      "title": "In a Holidaze",
-      "releaseDate": "2026-12-02",
-      "quality": "hd",
-      "detectedAt": 1796323893923
     }
   ]
 }
