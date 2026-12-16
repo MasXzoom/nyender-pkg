@@ -2,7 +2,7 @@ name: Monitor Film Baru & Push FCM
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 */2 * * *'
   release:
     types: [published]
   workflow_dispatch:
