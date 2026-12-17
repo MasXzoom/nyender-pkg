@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797462523951,
-  "lastWakeupAt": 1797462523951,
+  "updatedAt": 1797487596667,
+  "lastWakeupAt": 1797487596667,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -119,7 +119,10 @@
     1151265,
     1559982,
     1458099,
-    1379486
+    1379486,
+    1649403,
+    1545057,
+    1286030
   ],
   "pendingMovies": {
     "1029639": {
@@ -158,12 +161,6 @@
       "popularity": 29.4365,
       "firstSeenAt": 1796230302337
     },
-    "1286030": {
-      "title": "Apophis 2029",
-      "releaseDate": "2026-12-30",
-      "popularity": 1.4662,
-      "firstSeenAt": 1796820697934
-    },
     "1287365": {
       "title": "The Liberation",
       "releaseDate": "2026-11-06",
@@ -185,7 +182,7 @@
     "1301248": {
       "title": "2 Aile Arasında",
       "releaseDate": "2026-12-03",
-      "popularity": 97.9688,
+      "popularity": 81.2055,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -215,7 +212,7 @@
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2027-01-13",
-      "popularity": 14.7261,
+      "popularity": 15.3814,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -233,7 +230,7 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 36.1126,
+      "popularity": 35.2999,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
@@ -266,16 +263,10 @@
       "popularity": 1.7377,
       "firstSeenAt": 1795745679461
     },
-    "1545057": {
-      "title": "최종면접",
-      "releaseDate": "2026-11-06",
-      "popularity": 1.5185,
-      "firstSeenAt": 1795616943472
-    },
     "1584720": {
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 988.8029,
+      "popularity": 892.9818,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
@@ -359,19 +350,13 @@
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 1.842,
+      "popularity": 2.0869,
       "firstSeenAt": 1796230302337
-    },
-    "1649403": {
-      "title": "George Michael: The Faith Tour",
-      "releaseDate": "2026-12-11",
-      "popularity": 4.3736,
-      "firstSeenAt": 1796435486183
     },
     "1653298": {
       "title": "Prasert",
       "releaseDate": "2026-11-26",
-      "popularity": 77.0692,
+      "popularity": 73.1731,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -425,7 +410,7 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 14.8973,
+      "popularity": 13.448,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -503,7 +488,7 @@
     "1870711": {
       "title": "Avengers: Doomsday World Premiere",
       "releaseDate": "2026-12-14",
-      "popularity": 7.9577,
+      "popularity": 23.2098,
       "firstSeenAt": 1797396085608
     },
     "1874599": {
@@ -520,6 +505,27 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1649403",
+      "title": "George Michael: The Faith Tour",
+      "releaseDate": "2026-12-11",
+      "quality": "cam",
+      "detectedAt": 1797487596667
+    },
+    {
+      "id": "1545057",
+      "title": "Final Interview",
+      "releaseDate": "2026-11-06",
+      "quality": "cam",
+      "detectedAt": 1797487596668
+    },
+    {
+      "id": "1286030",
+      "title": "Apophis 2029",
+      "releaseDate": "2026-12-30",
+      "quality": "cam",
+      "detectedAt": 1797487596669
+    },
     {
       "id": "1458099",
       "title": "The Only Living Pickpocket in New York",
@@ -708,27 +714,6 @@
       "releaseDate": "2026-12-04",
       "quality": "hd",
       "detectedAt": 1796777205457
-    },
-    {
-      "id": "1430303",
-      "title": "고인아파트",
-      "releaseDate": "2026-12-09",
-      "quality": "cam",
-      "detectedAt": 1796643569348
-    },
-    {
-      "id": "1519780",
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "releaseDate": "2026-12-04",
-      "quality": "hd",
-      "detectedAt": 1796552910947
-    },
-    {
-      "id": "1591961",
-      "title": "僕の狂ったフェミ彼女",
-      "releaseDate": "2026-12-03",
-      "quality": "hd",
-      "detectedAt": 1796498346951
     }
   ]
 }
