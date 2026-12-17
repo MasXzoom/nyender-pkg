@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797534516601,
-  "lastWakeupAt": 1797534516601,
+  "updatedAt": 1797550985819,
+  "lastWakeupAt": 1797550985819,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -122,7 +122,9 @@
     1379486,
     1649403,
     1545057,
-    1286030
+    1286030,
+    1437981,
+    1417487
   ],
   "pendingMovies": {
     "1029639": {
@@ -235,7 +237,7 @@
     },
     "1421903": {
       "title": "Werwulf",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-24",
       "popularity": 22.3152,
       "firstSeenAt": 1796230302337
     },
@@ -244,12 +246,6 @@
       "releaseDate": "2026-10-23",
       "popularity": 2.4304,
       "firstSeenAt": 1795578197872
-    },
-    "1437981": {
-      "title": "Coward",
-      "releaseDate": "2026-12-25",
-      "popularity": 12.2227,
-      "firstSeenAt": 1796230302337
     },
     "1473784": {
       "title": "Bunker",
@@ -506,6 +502,20 @@
   },
   "recentDrops": [
     {
+      "id": "1437981",
+      "title": "Coward",
+      "releaseDate": "2026-12-25",
+      "quality": "cam",
+      "detectedAt": 1797550985819
+    },
+    {
+      "id": "1417487",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "releaseDate": "2026-12-16",
+      "quality": "hd",
+      "detectedAt": 1797550985820
+    },
+    {
       "id": "1649403",
       "title": "George Michael: The Faith Tour",
       "releaseDate": "2026-12-11",
@@ -700,20 +710,6 @@
       "releaseDate": "2026-12-04",
       "quality": "cam",
       "detectedAt": 1796875997555
-    },
-    {
-      "id": "1494621",
-      "title": "Dada",
-      "releaseDate": "2026-12-24",
-      "quality": "cam",
-      "detectedAt": 1796820697934
-    },
-    {
-      "id": "1620313",
-      "title": "黒牢城",
-      "releaseDate": "2026-12-04",
-      "quality": "hd",
-      "detectedAt": 1796777205457
     }
   ]
 }
