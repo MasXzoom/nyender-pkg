@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797550985819,
-  "lastWakeupAt": 1797550985819,
+  "updatedAt": 1797572240876,
+  "lastWakeupAt": 1797572240876,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -130,7 +130,7 @@
     "1029639": {
       "title": "Billy Knight",
       "releaseDate": "2027-01-08",
-      "popularity": 2.4721,
+      "popularity": 2.3498,
       "firstSeenAt": 1797434994157
     },
     "1103760": {
@@ -148,7 +148,7 @@
     "1214368": {
       "title": "Golmaal 5",
       "releaseDate": "2027-01-08",
-      "popularity": 4.2149,
+      "popularity": 3.9141,
       "firstSeenAt": 1797396085608
     },
     "1241803": {
@@ -160,13 +160,13 @@
     "1260649": {
       "title": "Jumanji: Open World",
       "releaseDate": "2026-12-25",
-      "popularity": 30.9349,
+      "popularity": 36.4111,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
       "releaseDate": "2026-11-06",
-      "popularity": 3.4676,
+      "popularity": 4.0611,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -178,13 +178,13 @@
     "1300926": {
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
-      "popularity": 23.3359,
+      "popularity": 25.7452,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "releaseDate": "2026-12-03",
-      "popularity": 81.2055,
+      "popularity": 71.6707,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -196,25 +196,25 @@
     "1370191": {
       "title": "Tender Loving Care",
       "releaseDate": "2026-12-11",
-      "popularity": 4.2555,
+      "popularity": 4.4883,
       "firstSeenAt": 1796230302337
     },
     "1372443": {
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
-      "popularity": 9.1189,
+      "popularity": 9.7536,
       "firstSeenAt": 1796230302337
     },
     "1380163": {
       "title": "Pendulum",
       "releaseDate": "2027-01-01",
-      "popularity": 2.4859,
+      "popularity": 2.7149,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
       "title": "The Debut",
       "releaseDate": "2027-01-13",
-      "popularity": 15.3814,
+      "popularity": 17.3222,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -232,13 +232,13 @@
     "1408207": {
       "title": "Zero A.D.: The Birth of Christ",
       "releaseDate": "2026-12-11",
-      "popularity": 35.2999,
+      "popularity": 35.4241,
       "firstSeenAt": 1795578197872
     },
     "1421903": {
       "title": "Werwulf",
-      "releaseDate": "2026-12-24",
-      "popularity": 22.3152,
+      "releaseDate": "2026-12-25",
+      "popularity": 22.9242,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -262,7 +262,7 @@
     "1584720": {
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "releaseDate": "2026-12-11",
-      "popularity": 892.9818,
+      "popularity": 758.0366,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
@@ -310,7 +310,7 @@
     "1597242": {
       "title": "Cameron Winter at Carnegie Hall",
       "releaseDate": "2026-11-20",
-      "popularity": 1.7203,
+      "popularity": 1.9899,
       "firstSeenAt": 1796820697934
     },
     "1605869": {
@@ -340,7 +340,7 @@
     "1632665": {
       "title": "January 12 Vidudala",
       "releaseDate": "2027-01-12",
-      "popularity": 2.0735,
+      "popularity": 2.6747,
       "firstSeenAt": 1797462523951
     },
     "1642283": {
@@ -352,7 +352,7 @@
     "1653298": {
       "title": "Prasert",
       "releaseDate": "2026-11-26",
-      "popularity": 73.1731,
+      "popularity": 66.0786,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -364,7 +364,7 @@
     "1666864": {
       "title": "Rehearsals for a Revolution",
       "releaseDate": "2027-01-08",
-      "popularity": 2.0191,
+      "popularity": 1.7879,
       "firstSeenAt": 1797434994157
     },
     "1691495": {
@@ -406,7 +406,7 @@
     "1732866": {
       "title": "3726 MDPL",
       "releaseDate": "2026-12-03",
-      "popularity": 13.448,
+      "popularity": 13.1678,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -484,7 +484,7 @@
     "1870711": {
       "title": "Avengers: Doomsday World Premiere",
       "releaseDate": "2026-12-14",
-      "popularity": 23.2098,
+      "popularity": 38.036,
       "firstSeenAt": 1797396085608
     },
     "1874599": {
