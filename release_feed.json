@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797572240876,
-  "lastWakeupAt": 1797572240876,
+  "updatedAt": 1797598817677,
+  "lastWakeupAt": 1797598817677,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -247,6 +247,12 @@
       "popularity": 2.4304,
       "firstSeenAt": 1795578197872
     },
+    "1440769": {
+      "title": "The Beekeeper 2",
+      "releaseDate": "2027-01-13",
+      "popularity": 13.5692,
+      "firstSeenAt": 1797598817677
+    },
     "1473784": {
       "title": "Bunker",
       "releaseDate": "2026-12-11",
@@ -316,13 +322,13 @@
     "1605869": {
       "title": "Beneran Horor",
       "releaseDate": "2026-12-31",
-      "popularity": 0.9486,
+      "popularity": 1.2726,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
       "title": "5 cm: Revolusi Hati",
       "releaseDate": "2026-12-24",
-      "popularity": 1.2556,
+      "popularity": 1.2009,
       "firstSeenAt": 1796230302337
     },
     "1618188": {
@@ -346,7 +352,7 @@
     "1642283": {
       "title": "Filosofi Teras",
       "releaseDate": "2026-12-24",
-      "popularity": 2.0869,
+      "popularity": 2.1683,
       "firstSeenAt": 1796230302337
     },
     "1653298": {
