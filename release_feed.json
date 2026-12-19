@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797657984521,
-  "lastWakeupAt": 1797657984521,
+  "updatedAt": 1797683339923,
+  "lastWakeupAt": 1797683339923,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -126,7 +126,8 @@
     1437981,
     1417487,
     1408207,
-    1117898
+    1117898,
+    1372443
   ],
   "pendingMovies": {
     "1029639": {
@@ -186,7 +187,7 @@
       "title": "The Angry Birds Movie 3",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 25.7452,
+      "popularity": 25.0501,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
@@ -207,13 +208,6 @@
       "origLang": "en",
       "releaseDate": "2026-12-11",
       "popularity": 5.1338,
-      "firstSeenAt": 1796230302337
-    },
-    "1372443": {
-      "title": "Mr. Irrelevant",
-      "origLang": "en",
-      "releaseDate": "2026-12-25",
-      "popularity": 9.782,
       "firstSeenAt": 1796230302337
     },
     "1380163": {
@@ -259,7 +253,7 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 13.5692,
+      "popularity": 14.6564,
       "firstSeenAt": 1797598817677
     },
     "1473784": {
@@ -295,8 +289,9 @@
     },
     "1589636": {
       "title": "Datang Akan Pergi",
+      "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 0.8776,
+      "popularity": 1.3102,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
@@ -371,7 +366,7 @@
       "title": "Filosofi Teras",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 2.1683,
+      "popularity": 2.5111,
       "firstSeenAt": 1796230302337
     },
     "1653298": {
@@ -526,9 +521,23 @@
       "releaseDate": "2026-12-16",
       "popularity": 0.3642,
       "firstSeenAt": 1796932108551
+    },
+    "1884240": {
+      "title": "Doomsday Avengers",
+      "origLang": "en",
+      "releaseDate": "2026-12-04",
+      "popularity": 33.4746,
+      "firstSeenAt": 1797683339923
     }
   },
   "recentDrops": [
+    {
+      "id": "1372443",
+      "title": "Mr. Irrelevant",
+      "releaseDate": "2026-12-25",
+      "quality": "cam",
+      "detectedAt": 1797683339923
+    },
     {
       "id": "1408207",
       "title": "Zero A.D.: The Birth of Christ",
@@ -731,13 +740,6 @@
       "releaseDate": "2026-12-11",
       "quality": "hd",
       "detectedAt": 1797048966986
-    },
-    {
-      "id": "940009",
-      "title": "Ray Gunn",
-      "releaseDate": "2026-12-04",
-      "quality": "cam",
-      "detectedAt": 1796984368048
     }
   ]
 }
