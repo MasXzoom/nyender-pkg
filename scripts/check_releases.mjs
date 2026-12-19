@@ -8,9 +8,19 @@ const TMDB_KEY = process.env.TMDB_API_KEY || '8476a7ab80ad76f0936744df0430e67c';
 const NYENDER_RESOLVE_BASE = 'https://nyender.my.id/api/resolve';
 const CINESRC_API = 'https://cinesrc.st/api/stream';
 const CINESRC_KEY = '392948';
+const CINESRC_FALLBACK_PROVIDERS = ['light', 'nebula', 'comet', 'erebus'];
 const EVENT_NAME = process.env.GITHUB_EVENT_NAME || '';
 const DRY_RUN = process.env.DRY_RUN === '1';
-const NON_LATIN_RE = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff\u0900-\u0e7f]/;
+const NON_LATIN_RE =
+  /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff\u0900-\u109f\u1780-\u17ff]/;
+const INDIAN_LANGS = new Set(['hi', 'ta', 'te', 'ml', 'kn', 'bn', 'mr', 'pa', 'gu', 'ur']);
+
+function normOrigLang(raw) {
+  const s = String(raw || '').trim().toLowerCase();
+  if (!s) return '';
+  if (s === 'cn' || s.startsWith('zh')) return 'zh';
+  return s.slice(0, 2);
+}
 
 function isoOffsetDays(days) {
   const d = new Date();
@@ -31,8 +41,8 @@ async function fetchJson(url, headers = {}, timeoutMs = 8000) {
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     const res = await fetch(url, { headers, signal: ctrl.signal });
-    if (!res.ok) return { ok: false, status: res.status, data: null };
     const data = await res.json().catch(() => null);
+    if (!res.ok) return { ok: false, status: res.status, data };
     return { ok: true, status: res.status, data };
   } catch {
     return { ok: false, status: 0, data: null };
@@ -136,6 +146,7 @@ async function fetchCandidateMovies() {
       if (!relDate || relDate < minDate) continue;
       const title = String(item.title || item.original_title || '').trim();
       if (!title) continue;
+      const origLang = normOrigLang(item.original_language);
       if (lang === 'en' && !NON_LATIN_RE.test(title) && !enTitleMap.has(id)) {
         enTitleMap.set(id, title);
       }
@@ -149,7 +160,8 @@ async function fetchCandidateMovies() {
           id,
           title,
           lang,
-          releaseDate: String(item.release_date || '').slice(0, 10),
+          origLang,
+          releaseDate: relDate,
           popularity: Number(item.popularity || 0),
         });
       } else {
@@ -157,7 +169,8 @@ async function fetchCandidateMovies() {
           id,
           title: preferThisTitle ? title : existing.title,
           lang: preferThisTitle ? lang : existing.lang,
-          releaseDate: existing.releaseDate || String(item.release_date || '').slice(0, 10),
+          origLang: existing.origLang || origLang,
+          releaseDate: existing.releaseDate || relDate,
           popularity: Math.max(existing.popularity, Number(item.popularity || 0)),
         });
       }
@@ -166,6 +179,7 @@ async function fetchCandidateMovies() {
   const candidates = [...map.values()].map((m) => ({
     id: m.id,
     title: NON_LATIN_RE.test(m.title) && enTitleMap.has(m.id) ? enTitleMap.get(m.id) : m.title,
+    origLang: m.origLang || '',
     releaseDate: m.releaseDate,
     popularity: m.popularity,
   }));
@@ -188,17 +202,56 @@ async function ensureLatinTitle(movieId, title, enTitleMap) {
   return title;
 }
 
-function parseStreamPayload(data) {
-  if (!data || !Array.isArray(data.url)) {
+function isDeadEdgeUrl(rawUrl) {
+  const s = String(rawUrl || '').toLowerCase();
+  return s.includes('nova-ams-edge01.bright67.online');
+}
+
+function isRejectedDubEntry(entry, origLang) {
+  const cleanOrig = normOrigLang(origLang);
+  const entryLang = normOrigLang(entry?.lang || entry?.language || entry?.audio || '');
+  const meta = `${entry?.label || ''} ${entry?.name || ''} ${entry?.title || ''} ${entry?.audio || ''} ${entry?.language || ''}`.toLowerCase();
+
+  const indianWordRe = /\b(hindi|tamil|telugu|malayalam|kannada|bengali|marathi|punjabi)\b/i;
+  const explicitIndianDubRe =
+    /\b(hindi|tamil|telugu|malayalam|kannada)\s*dub|\bdubbed\s*(?:in\s*)?(hindi|tamil|telugu|malayalam|kannada)\b/i;
+
+  if (cleanOrig && !INDIAN_LANGS.has(cleanOrig)) {
+    if ((entryLang && INDIAN_LANGS.has(entryLang)) || indianWordRe.test(meta)) {
+      return true;
+    }
+  } else if (!cleanOrig && explicitIndianDubRe.test(meta)) {
+    return true;
+  }
+
+  if (cleanOrig && cleanOrig !== 'ru' && (entryLang === 'ru' || /\b(russian|rus\s*dub|dublado\s*rus)\b/i.test(meta))) {
+    return true;
+  }
+  return false;
+}
+
+function parseStreamPayload(data, origLang = '') {
+  if (!data) {
     return { status: 'unavailable', quality: null };
   }
-  const camRe = /\b(cam|hdcam|camrip|telesync|hdts|ts)\b/i;
+  const list = Array.isArray(data.url)
+    ? data.url
+    : typeof data.url === 'string' && data.url.trim()
+      ? [{ url: data.url.trim(), quality: data.quality || data.max_quality || '' }]
+      : [];
+  if (list.length === 0) {
+    return { status: 'unavailable', quality: null };
+  }
+  // Jangan gunakan bare \bts\b agar URL segmen .ts HLS atau kata umum tidak salah terdeteksi CAM
+  const camRe = /\b(cam|hdcam|camrip|s3dcam|telesync|telecine|hdts|hdtc|predvd|workprint)\b/i;
   const topMeta = `${data.max_quality || ''} ${data.quality || ''} ${data.provider || ''}`;
+  const effectiveOrig = normOrigLang(origLang || data.orig_lang || '');
   let validCount = 0;
   let camCount = 0;
-  for (const u of data.url) {
+  for (const u of list) {
     const raw = String(u?.url || '').trim();
-    if (!raw) continue;
+    if (!raw || isDeadEdgeUrl(raw)) continue;
+    if (isRejectedDubEntry(u, effectiveOrig)) continue;
     validCount++;
     const meta = `${topMeta} ${u?.quality || ''} ${u?.label || ''} ${u?.name || ''} ${u?.source || ''}`;
     if (camRe.test(meta)) camCount++;
@@ -212,50 +265,64 @@ function parseStreamPayload(data) {
   };
 }
 
-async function probeMovieStream(movieId) {
-  // 1. Utamakan server resmi Nyender (/api/resolve, mencakup LIGHT/EREBUS/NEBULA/AURORA/dll.)
+async function probeMovieStream(movieId, origLang = '') {
+  const cleanOrig = normOrigLang(origLang);
+  const langParam = cleanOrig ? `&lang=${encodeURIComponent(cleanOrig)}` : '';
+
+  // 1. Utamakan server resmi Nyender (/api/resolve mencakup singleflight, filter dubbing, & unwrap HLS)
   const nyRes = await fetchJson(
-    `${NYENDER_RESOLVE_BASE}/${movieId}?type=movie`,
-    { 'User-Agent': 'NyenderReleaseMonitor/1.4' },
-    12000
+    `${NYENDER_RESOLVE_BASE}/${movieId}?type=movie${langParam}`,
+    { 'User-Agent': 'NyenderReleaseMonitor/1.5' },
+    15000
   );
   if (nyRes.ok && nyRes.data) {
-    return parseStreamPayload(nyRes.data);
+    return parseStreamPayload(nyRes.data, cleanOrig);
   }
-  if (nyRes.status === 404) {
+  if (nyRes.status === 404 || nyRes.data?.error === 'no_streams') {
     return { status: 'unavailable', quality: null };
   }
 
-  // 2. Cadangan cinesrc.st hanya jika server utama sedang tidak terjangkau / 5xx
-  const url = `${CINESRC_API}?apiKey=${CINESRC_KEY}&id=${movieId}&type=movie`;
-  const r = await fetchJson(
-    url,
-    {
-      Referer: 'https://cinesrc.st/',
-      Origin: 'https://cinesrc.st',
-      'User-Agent': 'NyenderReleaseMonitor/1.4',
-    },
-    7000
-  );
-  if (r.status === 0 || r.status >= 500) {
+  // 2. Cadangan cinesrc.st per provider sehat hanya jika server utama sedang 5xx / timeout jaringan
+  let sawCleanEmpty = false;
+  let sawTransientError = false;
+  for (const prov of CINESRC_FALLBACK_PROVIDERS) {
+    const url = `${CINESRC_API}?apiKey=${CINESRC_KEY}&id=${movieId}&type=movie&provider=${encodeURIComponent(prov)}`;
+    const r = await fetchJson(
+      url,
+      {
+        Referer: 'https://cinesrc.st/',
+        Origin: 'https://cinesrc.st',
+        'User-Agent': 'NyenderReleaseMonitor/1.5',
+      },
+      6500
+    );
+    if (r.ok && r.data) {
+      const parsed = parseStreamPayload(r.data, cleanOrig);
+      if (parsed.status === 'available') return parsed;
+      sawCleanEmpty = true;
+      continue;
+    }
+    if (r.status === 404) {
+      sawCleanEmpty = true;
+      continue;
+    }
+    sawTransientError = true;
+  }
+  if (sawTransientError && !sawCleanEmpty) {
     return { status: 'transient_error', quality: null };
   }
-  if (r.status === 404 || !r.ok) {
-    return { status: 'unavailable', quality: null };
-  }
-  return parseStreamPayload(r.data);
+  return { status: 'unavailable', quality: null };
 }
 
 /**
  * Cek tipe rilis resmi di TMDB (/movie/{id}/release_dates):
- * type 1/2/3 = Premiere / Bioskop saja -> kalau sudah ada stream, berarti rekaman bioskop (CAM/HDCAM/TS).
+ * type 1/2/3 = Premiere / Bioskop saja -> kalau sudah ada stream, berarti rekaman bioskop (CAM/HDCAM/HDTS).
  * type 4/5/6 = Digital (WEB-DL) / Blu-ray / TV sudah rilis -> kualitas HD jernih.
  */
 async function resolveReleaseQuality(movieId, releaseDate, streamHint) {
   if (streamHint === 'cam') return 'cam';
   const today = isoOffsetDays(0);
   if (releaseDate && releaseDate > today) {
-    // Belum lewat tanggal rilis resmi sama sekali tapi sudah bocor stream -> pasti CAM / leak awal
     return 'cam';
   }
   const r = await fetchJson(
@@ -302,12 +369,19 @@ async function main() {
   const rawSa = process.env.FIREBASE_SERVICE_ACCOUNT || '';
   const sa = rawSa ? JSON.parse(rawSa) : null;
   let accessToken = null;
-  if (sa?.project_id && sa?.private_key) {
+  if (!DRY_RUN && sa?.project_id && sa?.private_key) {
     accessToken = await getFcmAccessToken(sa);
   }
 
-  // Jika dipicu oleh rilis APK baru di GitHub Releases, langsung dorong sinyal update ke semua HP
-  if (EVENT_NAME === 'release' && sa && accessToken) {
+  // Jika dipicu oleh rilis APK baru di GitHub Releases, langsung dorong sinyal update ke semua perangkat
+  if (EVENT_NAME === 'release') {
+    if (DRY_RUN) {
+      console.log('[DRY_RUN] Would send FCM app_update push.');
+      return;
+    }
+    if (!sa || !accessToken) {
+      throw new Error('FIREBASE_SERVICE_ACCOUNT secret is required for release event.');
+    }
     await sendFcmTopicData(sa.project_id, accessToken, 'nyender_app_updates', {
       kind: 'app_update',
       ts: Date.now(),
@@ -339,7 +413,11 @@ async function main() {
   // Gabungkan film yang sebelumnya pending (belum ada stream) agar tetap dipantau sampai videonya masuk
   const byId = new Map();
   for (const c of candidates) {
-    byId.set(c.id, c);
+    const prevMeta = pendingMap[String(c.id)];
+    byId.set(c.id, {
+      ...c,
+      origLang: c.origLang || normOrigLang(prevMeta?.origLang),
+    });
   }
   for (const [idStr, meta] of Object.entries(pendingMap)) {
     const id = Number(idStr);
@@ -347,6 +425,7 @@ async function main() {
       byId.set(id, {
         id,
         title: meta.title || `Movie ${id}`,
+        origLang: normOrigLang(meta.origLang),
         releaseDate: meta.releaseDate || '',
         popularity: meta.popularity || 0,
       });
@@ -360,7 +439,7 @@ async function main() {
   console.log(`Candidates=${candidates.length}, probing=${toProbe.length}, bootstrapped=${feed.bootstrapped}`);
 
   const probeResults = await runPool(toProbe, 4, async (movie) => {
-    const res = await probeMovieStream(movie.id);
+    const res = await probeMovieStream(movie.id, movie.origLang);
     return { movie, ...res };
   });
 
@@ -399,6 +478,7 @@ async function main() {
       if (movie.releaseDate && movie.releaseDate >= minDropDate) {
         pendingMap[idKey] = {
           title: movie.title,
+          origLang: movie.origLang || normOrigLang(pendingMap[idKey]?.origLang) || undefined,
           releaseDate: movie.releaseDate,
           popularity: movie.popularity,
           firstSeenAt: pendingMap[idKey]?.firstSeenAt || now,

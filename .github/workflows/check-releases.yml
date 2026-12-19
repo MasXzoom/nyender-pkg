@@ -17,10 +17,15 @@ concurrency:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Sync latest main before probing
+        run: git pull --rebase origin main
 
       - name: Setup Node.js 20
         uses: actions/setup-node@v4
@@ -34,13 +39,26 @@ jobs:
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: node scripts/check_releases.mjs
 
-      - name: Commit updated release_feed.json
+      - name: Commit updated release_feed.json safely
         run: |
           if git status --porcelain release_feed.json | grep -q release_feed.json; then
+            cp -f release_feed.json /tmp/release_feed.json.next
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add release_feed.json
-            git commit -m "chore: update release_feed.json [skip ci]"
-            git pull --rebase origin main || true
-            git push origin HEAD:main
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git reset --hard origin/main
+              cp -f /tmp/release_feed.json.next release_feed.json
+              git add release_feed.json
+              if git diff --cached --quiet; then
+                echo "No diff in release_feed.json after sync."
+                break
+              fi
+              git commit -m "chore: update release_feed.json [skip ci]"
+              if git push origin HEAD:main; then
+                echo "Pushed release_feed.json on attempt $attempt."
+                break
+              fi
+              sleep 2
+            done
           fi
