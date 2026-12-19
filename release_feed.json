@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797637623264,
-  "lastWakeupAt": 1797637623264,
+  "updatedAt": 1797657984521,
+  "lastWakeupAt": 1797657984521,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -124,19 +124,23 @@
     1545057,
     1286030,
     1437981,
-    1417487
+    1417487,
+    1408207,
+    1117898
   ],
   "pendingMovies": {
     "1029639": {
       "title": "Billy Knight",
+      "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.3498,
+      "popularity": 2.2127,
       "firstSeenAt": 1797434994157
     },
     "1091227": {
       "title": "Hurricanna",
+      "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.2238,
+      "popularity": 1.8456,
       "firstSeenAt": 1797637623264
     },
     "1103760": {
@@ -145,16 +149,11 @@
       "popularity": 2.3082,
       "firstSeenAt": 1795578197872
     },
-    "1117898": {
-      "title": "The Cat in the Hat",
-      "releaseDate": "2026-10-31",
-      "popularity": 22.8747,
-      "firstSeenAt": 1795578197872
-    },
     "1214368": {
       "title": "Golmaal 5",
+      "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 3.9141,
+      "popularity": 8.1948,
       "firstSeenAt": 1797396085608
     },
     "1241803": {
@@ -165,14 +164,16 @@
     },
     "1260649": {
       "title": "Jumanji: Open World",
+      "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 36.4111,
+      "popularity": 39.2142,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
+      "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 4.0611,
+      "popularity": 4.262,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -183,14 +184,16 @@
     },
     "1300926": {
       "title": "The Angry Birds Movie 3",
+      "origLang": "en",
       "releaseDate": "2026-12-23",
       "popularity": 25.7452,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
+      "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 71.6707,
+      "popularity": 67.6584,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -201,26 +204,30 @@
     },
     "1370191": {
       "title": "Tender Loving Care",
+      "origLang": "en",
       "releaseDate": "2026-12-11",
-      "popularity": 4.4883,
+      "popularity": 5.1338,
       "firstSeenAt": 1796230302337
     },
     "1372443": {
       "title": "Mr. Irrelevant",
+      "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 9.7536,
+      "popularity": 9.782,
       "firstSeenAt": 1796230302337
     },
     "1380163": {
       "title": "Pendulum",
+      "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 2.7149,
+      "popularity": 2.7962,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
       "title": "The Debut",
+      "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 17.3222,
+      "popularity": 18.7598,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -235,16 +242,11 @@
       "popularity": 22.0409,
       "firstSeenAt": 1795616943472
     },
-    "1408207": {
-      "title": "Zero A.D.: The Birth of Christ",
-      "releaseDate": "2026-12-11",
-      "popularity": 35.4241,
-      "firstSeenAt": 1795578197872
-    },
     "1421903": {
       "title": "Werwulf",
+      "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 22.9242,
+      "popularity": 23.3688,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -255,6 +257,7 @@
     },
     "1440769": {
       "title": "The Beekeeper 2",
+      "origLang": "en",
       "releaseDate": "2027-01-13",
       "popularity": 13.5692,
       "firstSeenAt": 1797598817677
@@ -273,8 +276,9 @@
     },
     "1584720": {
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "origLang": "tr",
       "releaseDate": "2026-12-11",
-      "popularity": 758.0366,
+      "popularity": 643.528,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
@@ -327,6 +331,7 @@
     },
     "1605869": {
       "title": "Beneran Horor",
+      "origLang": "id",
       "releaseDate": "2026-12-31",
       "popularity": 1.2726,
       "firstSeenAt": 1796820697934
@@ -357,20 +362,23 @@
     },
     "1632665": {
       "title": "January 12 Vidudala",
+      "origLang": "te",
       "releaseDate": "2027-01-12",
-      "popularity": 2.6747,
+      "popularity": 2.4408,
       "firstSeenAt": 1797462523951
     },
     "1642283": {
       "title": "Filosofi Teras",
+      "origLang": "id",
       "releaseDate": "2026-12-24",
       "popularity": 2.1683,
       "firstSeenAt": 1796230302337
     },
     "1653298": {
       "title": "Prasert",
+      "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 66.0786,
+      "popularity": 57.9885,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -423,8 +431,9 @@
     },
     "1732866": {
       "title": "3726 MDPL",
+      "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 13.1678,
+      "popularity": 12.6756,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -501,8 +510,9 @@
     },
     "1870711": {
       "title": "Avengers: Doomsday World Premiere",
+      "origLang": "en",
       "releaseDate": "2026-12-14",
-      "popularity": 38.036,
+      "popularity": 43.2476,
       "firstSeenAt": 1797396085608
     },
     "1874599": {
@@ -519,6 +529,20 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1408207",
+      "title": "Zero A.D.: The Birth of Christ",
+      "releaseDate": "2026-12-11",
+      "quality": "cam",
+      "detectedAt": 1797657984521
+    },
+    {
+      "id": "1117898",
+      "title": "The Cat in the Hat",
+      "releaseDate": "2026-10-31",
+      "quality": "cam",
+      "detectedAt": 1797657984522
+    },
     {
       "id": "1437981",
       "title": "Coward",
@@ -714,20 +738,6 @@
       "releaseDate": "2026-12-04",
       "quality": "cam",
       "detectedAt": 1796984368048
-    },
-    {
-      "id": "1625106",
-      "title": "Permafrost",
-      "releaseDate": "2026-12-10",
-      "quality": "hd",
-      "detectedAt": 1796984368048
-    },
-    {
-      "id": "1287520",
-      "title": "November 1963",
-      "releaseDate": "2026-12-04",
-      "quality": "cam",
-      "detectedAt": 1796875997555
     }
   ]
 }
