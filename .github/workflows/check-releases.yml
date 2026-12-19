@@ -45,6 +45,7 @@ jobs:
             cp -f release_feed.json /tmp/release_feed.json.next
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            pushed=0
             for attempt in 1 2 3; do
               git fetch origin main
               git reset --hard origin/main
@@ -52,13 +53,19 @@ jobs:
               git add release_feed.json
               if git diff --cached --quiet; then
                 echo "No diff in release_feed.json after sync."
+                pushed=1
                 break
               fi
               git commit -m "chore: update release_feed.json [skip ci]"
               if git push origin HEAD:main; then
                 echo "Pushed release_feed.json on attempt $attempt."
+                pushed=1
                 break
               fi
               sleep 2
             done
+            if [ "$pushed" -ne 1 ]; then
+              echo "ERROR: Failed to push release_feed.json after 3 attempts." >&2
+              exit 1
+            fi
           fi
