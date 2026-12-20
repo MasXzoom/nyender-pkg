@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797770107347,
-  "lastWakeupAt": 1797770107347,
+  "updatedAt": 1797791750558,
+  "lastWakeupAt": 1797791750558,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -166,7 +166,7 @@
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
-      "releaseDate": "2026-12-23",
+      "releaseDate": "2026-12-25",
       "popularity": 41.5381,
       "firstSeenAt": 1796230302337
     },
@@ -267,6 +267,13 @@
       "releaseDate": "2026-11-11",
       "popularity": 1.7377,
       "firstSeenAt": 1795745679461
+    },
+    "1505506": {
+      "title": "Rocky Wake",
+      "origLang": "en",
+      "releaseDate": "2027-01-01",
+      "popularity": 2.081,
+      "firstSeenAt": 1797791750558
     },
     "1584720": {
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
