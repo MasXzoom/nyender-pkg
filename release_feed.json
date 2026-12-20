@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797721835058,
-  "lastWakeupAt": 1797721835058,
+  "updatedAt": 1797743781722,
+  "lastWakeupAt": 1797743781722,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -167,7 +167,7 @@
       "title": "Jumanji: Open World",
       "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 39.2142,
+      "popularity": 41.5381,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
@@ -187,14 +187,14 @@
       "title": "The Angry Birds Movie 3",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 25.0501,
+      "popularity": 25.2798,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 67.6584,
+      "popularity": 73.0141,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -221,7 +221,7 @@
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 18.7598,
+      "popularity": 18.9467,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -253,7 +253,7 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 14.6564,
+      "popularity": 14.551,
       "firstSeenAt": 1797598817677
     },
     "1473784": {
@@ -272,7 +272,7 @@
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "origLang": "tr",
       "releaseDate": "2026-12-11",
-      "popularity": 643.528,
+      "popularity": 444.2834,
       "firstSeenAt": 1796091458182
     },
     "1585239": {
@@ -291,7 +291,7 @@
       "title": "Datang Akan Pergi",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 1.3102,
+      "popularity": 1.2875,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
@@ -333,8 +333,9 @@
     },
     "1607692": {
       "title": "5 cm: Revolusi Hati",
+      "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 1.2009,
+      "popularity": 1.3624,
       "firstSeenAt": 1796230302337
     },
     "1618188": {
@@ -366,14 +367,14 @@
       "title": "Filosofi Teras",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 2.5111,
+      "popularity": 2.9852,
       "firstSeenAt": 1796230302337
     },
     "1653298": {
       "title": "Prasert",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 57.9885,
+      "popularity": 51.3014,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -437,6 +438,13 @@
       "releaseDate": "2026-12-14",
       "popularity": 0.104,
       "firstSeenAt": 1795578197872
+    },
+    "1770196": {
+      "title": "Gak Masuk Akal",
+      "origLang": "id",
+      "releaseDate": "2027-01-07",
+      "popularity": 1.3347,
+      "firstSeenAt": 1797743781722
     },
     "1771024": {
       "title": "12 Mile: Guiding the Archipelago",
@@ -508,7 +516,7 @@
       "title": "Avengers: Doomsday World Premiere",
       "origLang": "en",
       "releaseDate": "2026-12-14",
-      "popularity": 43.2476,
+      "popularity": 41.0135,
       "firstSeenAt": 1797396085608
     },
     "1874599": {
@@ -527,7 +535,7 @@
       "title": "Doomsday Avengers",
       "origLang": "en",
       "releaseDate": "2026-12-04",
-      "popularity": 33.4746,
+      "popularity": 19.5366,
       "firstSeenAt": 1797683339923
     }
   },
