@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797743781722,
-  "lastWakeupAt": 1797743781722,
+  "updatedAt": 1797770107347,
+  "lastWakeupAt": 1797770107347,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -134,7 +134,7 @@
       "title": "Billy Knight",
       "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.2127,
+      "popularity": 2.5182,
       "firstSeenAt": 1797434994157
     },
     "1091227": {
@@ -154,7 +154,7 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 8.1948,
+      "popularity": 11.059,
       "firstSeenAt": 1797396085608
     },
     "1241803": {
@@ -166,7 +166,7 @@
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-23",
       "popularity": 41.5381,
       "firstSeenAt": 1796230302337
     },
@@ -174,7 +174,7 @@
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 4.262,
+      "popularity": 4.5451,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -207,14 +207,14 @@
       "title": "Tender Loving Care",
       "origLang": "en",
       "releaseDate": "2026-12-11",
-      "popularity": 5.1338,
+      "popularity": 5.2429,
       "firstSeenAt": 1796230302337
     },
     "1380163": {
       "title": "Pendulum",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 2.7962,
+      "popularity": 3.5349,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
@@ -240,7 +240,7 @@
       "title": "Werwulf",
       "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 23.3688,
+      "popularity": 22.302,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -346,8 +346,9 @@
     },
     "1619544": {
       "title": "Felicidades",
+      "origLang": "es",
       "releaseDate": "2026-12-18",
-      "popularity": 1.4685,
+      "popularity": 28.7022,
       "firstSeenAt": 1797620502375
     },
     "1630464": {
@@ -360,7 +361,7 @@
       "title": "January 12 Vidudala",
       "origLang": "te",
       "releaseDate": "2027-01-12",
-      "popularity": 2.4408,
+      "popularity": 2.4273,
       "firstSeenAt": 1797462523951
     },
     "1642283": {
@@ -387,7 +388,7 @@
       "title": "Rehearsals for a Revolution",
       "origLang": "fa",
       "releaseDate": "2027-01-08",
-      "popularity": 2.1269,
+      "popularity": 1.9117,
       "firstSeenAt": 1797434994157
     },
     "1691495": {
@@ -430,7 +431,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 12.6756,
+      "popularity": 11.7036,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
