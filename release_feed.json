@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797791750558,
-  "lastWakeupAt": 1797791750558,
+  "updatedAt": 1797810069006,
+  "lastWakeupAt": 1797810069006,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -127,7 +127,8 @@
     1417487,
     1408207,
     1117898,
-    1372443
+    1372443,
+    1241803
   ],
   "pendingMovies": {
     "1029639": {
@@ -155,12 +156,6 @@
       "origLang": "hi",
       "releaseDate": "2027-01-08",
       "popularity": 11.059,
-      "firstSeenAt": 1797396085608
-    },
-    "1241803": {
-      "title": "Les Misérables",
-      "releaseDate": "2026-10-14",
-      "popularity": 30.3402,
       "firstSeenAt": 1797396085608
     },
     "1260649": {
@@ -549,6 +544,13 @@
   },
   "recentDrops": [
     {
+      "id": "1241803",
+      "title": "Les Misérables",
+      "releaseDate": "2026-10-14",
+      "quality": "cam",
+      "detectedAt": 1797810069006
+    },
+    {
       "id": "1372443",
       "title": "Mr. Irrelevant",
       "releaseDate": "2026-12-25",
@@ -750,13 +752,6 @@
       "releaseDate": "2026-12-11",
       "quality": "hd",
       "detectedAt": 1797105060999
-    },
-    {
-      "id": "1623160",
-      "title": "En nombre de otro",
-      "releaseDate": "2026-12-11",
-      "quality": "hd",
-      "detectedAt": 1797048966986
     }
   ]
 }
