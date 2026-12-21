@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797832388097,
-  "lastWakeupAt": 1797832388097,
+  "updatedAt": 1797867859210,
+  "lastWakeupAt": 1797867859210,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -130,7 +130,8 @@
     1372443,
     1241803,
     1584720,
-    1870711
+    1870711,
+    1619544
   ],
   "pendingMovies": {
     "1029639": {
@@ -163,7 +164,7 @@
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-23",
       "popularity": 46.9361,
       "firstSeenAt": 1796230302337
     },
@@ -341,13 +342,6 @@
       "popularity": 1.7358,
       "firstSeenAt": 1795649969916
     },
-    "1619544": {
-      "title": "Felicidades",
-      "origLang": "es",
-      "releaseDate": "2026-12-18",
-      "popularity": 28.7022,
-      "firstSeenAt": 1797620502375
-    },
     "1630464": {
       "title": "Clarissa",
       "releaseDate": "2026-12-18",
@@ -369,7 +363,7 @@
       "firstSeenAt": 1796230302337
     },
     "1653298": {
-      "title": "Prasert",
+      "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
       "popularity": 43.3085,
@@ -531,6 +525,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1619544",
+      "title": "Felicidades",
+      "releaseDate": "2026-12-18",
+      "quality": "hd",
+      "detectedAt": 1797867859210
+    },
     {
       "id": "1584720",
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
@@ -733,13 +734,6 @@
       "releaseDate": "2026-12-18",
       "quality": "cam",
       "detectedAt": 1797396085620
-    },
-    {
-      "id": "1045968",
-      "title": "The Fox",
-      "releaseDate": "2026-12-04",
-      "quality": "cam",
-      "detectedAt": 1797396085621
     }
   ]
 }
