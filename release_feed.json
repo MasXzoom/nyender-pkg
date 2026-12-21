@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797810069006,
-  "lastWakeupAt": 1797810069006,
+  "updatedAt": 1797832388097,
+  "lastWakeupAt": 1797832388097,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -128,14 +128,16 @@
     1408207,
     1117898,
     1372443,
-    1241803
+    1241803,
+    1584720,
+    1870711
   ],
   "pendingMovies": {
     "1029639": {
       "title": "Billy Knight",
       "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.5182,
+      "popularity": 2.4068,
       "firstSeenAt": 1797434994157
     },
     "1091227": {
@@ -155,21 +157,21 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 11.059,
+      "popularity": 9.8397,
       "firstSeenAt": 1797396085608
     },
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 41.5381,
+      "popularity": 46.9361,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 4.5451,
+      "popularity": 4.6142,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -182,14 +184,14 @@
       "title": "The Angry Birds Movie 3",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 25.2798,
+      "popularity": 27.9531,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 73.0141,
+      "popularity": 67.2261,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -202,21 +204,21 @@
       "title": "Tender Loving Care",
       "origLang": "en",
       "releaseDate": "2026-12-11",
-      "popularity": 5.2429,
+      "popularity": 8.4507,
       "firstSeenAt": 1796230302337
     },
     "1380163": {
       "title": "Pendulum",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 3.5349,
+      "popularity": 3.1863,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 18.9467,
+      "popularity": 18.2871,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -235,7 +237,7 @@
       "title": "Werwulf",
       "origLang": "en",
       "releaseDate": "2026-12-25",
-      "popularity": 22.302,
+      "popularity": 24.1524,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -248,7 +250,7 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 14.551,
+      "popularity": 15.1086,
       "firstSeenAt": 1797598817677
     },
     "1473784": {
@@ -267,15 +269,8 @@
       "title": "Rocky Wake",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 2.081,
+      "popularity": 1.9924,
       "firstSeenAt": 1797791750558
-    },
-    "1584720": {
-      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "origLang": "tr",
-      "releaseDate": "2026-12-11",
-      "popularity": 444.2834,
-      "firstSeenAt": 1796091458182
     },
     "1585239": {
       "title": "Club Kid",
@@ -293,7 +288,7 @@
       "title": "Datang Akan Pergi",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 1.2875,
+      "popularity": 1.3852,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
@@ -363,21 +358,21 @@
       "title": "January 12 Vidudala",
       "origLang": "te",
       "releaseDate": "2027-01-12",
-      "popularity": 2.4273,
+      "popularity": 2.1702,
       "firstSeenAt": 1797462523951
     },
     "1642283": {
       "title": "Filosofi Teras",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 2.9852,
+      "popularity": 3.4056,
       "firstSeenAt": 1796230302337
     },
     "1653298": {
       "title": "Prasert",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 51.3014,
+      "popularity": 43.3085,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -433,7 +428,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 11.7036,
+      "popularity": 11.1134,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -446,7 +441,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.3347,
+      "popularity": 1.1934,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -515,13 +510,6 @@
       "popularity": 0.453,
       "firstSeenAt": 1796777205457
     },
-    "1870711": {
-      "title": "Avengers: Doomsday World Premiere",
-      "origLang": "en",
-      "releaseDate": "2026-12-14",
-      "popularity": 41.0135,
-      "firstSeenAt": 1797396085608
-    },
     "1874599": {
       "title": "Hidupku Untuk Maafmu",
       "releaseDate": "2026-12-17",
@@ -543,6 +531,20 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1584720",
+      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "releaseDate": "2026-12-11",
+      "quality": "hd",
+      "detectedAt": 1797832388097
+    },
+    {
+      "id": "1870711",
+      "title": "Avengers: Doomsday World Premiere",
+      "releaseDate": "2026-12-14",
+      "quality": "hd",
+      "detectedAt": 1797832388098
+    },
     {
       "id": "1241803",
       "title": "Les Misérables",
@@ -738,20 +740,6 @@
       "releaseDate": "2026-12-04",
       "quality": "cam",
       "detectedAt": 1797396085621
-    },
-    {
-      "id": "1389765",
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "releaseDate": "2026-12-14",
-      "quality": "cam",
-      "detectedAt": 1797151177943
-    },
-    {
-      "id": "1515392",
-      "title": "Bad Day",
-      "releaseDate": "2026-12-11",
-      "quality": "hd",
-      "detectedAt": 1797105060999
     }
   ]
 }
