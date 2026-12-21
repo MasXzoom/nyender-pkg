@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797867859210,
-  "lastWakeupAt": 1797867859210,
+  "updatedAt": 1797894449134,
+  "lastWakeupAt": 1797894449134,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -326,7 +326,7 @@
       "title": "Beneran Horor",
       "origLang": "id",
       "releaseDate": "2026-12-31",
-      "popularity": 1.2726,
+      "popularity": 1.0812,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
@@ -379,7 +379,7 @@
       "title": "Rehearsals for a Revolution",
       "origLang": "fa",
       "releaseDate": "2027-01-08",
-      "popularity": 1.9117,
+      "popularity": 2.2481,
       "firstSeenAt": 1797434994157
     },
     "1691495": {
