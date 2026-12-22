@@ -1,0 +1,74 @@
+name: Scheduled Publish v1.3.18 (25 Des 2026 00:00 WIB)
+
+on:
+  schedule:
+    # 2026-12-25 00:00 WIB = 2026-12-24 17:00 UTC (+ backup tick 25 menit kemudian)
+    - cron: '0 17 24 12 *'
+    - cron: '25 17 24 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-v1-3-18
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Promote v1.3.18 from Pre-release to Latest & push FCM
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          GITHUB_EVENT_NAME_ORIG: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          NOW=$(date +%s)
+          if [ "$GITHUB_EVENT_NAME_ORIG" = "schedule" ]; then
+            if [ "$NOW" -lt 1798131600 ] || [ "$NOW" -ge 1798218000 ]; then
+              echo "Outside 25 Dec 2026 WIB window (now=$NOW). Skipping."
+              exit 0
+            fi
+          fi
+
+          STATE=$(gh release view v1.3.18 --repo "${{ github.repository }}" --json isPrerelease,isDraft,isLatest)
+          echo "Current v1.3.18 state: $STATE"
+          IS_PRE=$(echo "$STATE" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(Boolean(d.isPrerelease || d.isDraft || !d.isLatest));")
+          if [ "$IS_PRE" != "true" ]; then
+            echo "v1.3.18 is already published as Latest. Nothing to do."
+            exit 0
+          fi
+
+          gh release edit v1.3.18             --repo "${{ github.repository }}"             --prerelease=false             --draft=false             --latest
+
+          echo "Waiting for releases/latest/download/version.json to serve v1.3.18..."
+          READY=0
+          for i in 1 2 3 4 5 6; do
+            BODY=$(curl -sS -L -H "Cache-Control: no-cache" --max-time 15               "https://github.com/${{ github.repository }}/releases/latest/download/version.json?ts=$(date +%s)-$i" || true)
+            if echo "$BODY" | grep -q '"versionName": "1.3.18"'; then
+              echo "Verified live Latest OTA manifest is v1.3.18!"
+              READY=1
+              break
+            fi
+            sleep 5
+          done
+          if [ "$READY" != "1" ]; then
+            echo "Warning: Latest manifest CDN still propagating; continuing FCM wakeup."
+          fi
+
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            GITHUB_EVENT_NAME=release node scripts/check_releases.mjs
+          else
+            echo "FIREBASE_SERVICE_ACCOUNT secret empty; devices will pick up v1.3.18 via periodic check."
+          fi
