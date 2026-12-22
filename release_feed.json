@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797894449134,
-  "lastWakeupAt": 1797894449134,
+  "updatedAt": 1797922276364,
+  "lastWakeupAt": 1797922276364,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -138,7 +138,7 @@
       "title": "Billy Knight",
       "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.4068,
+      "popularity": 2.5539,
       "firstSeenAt": 1797434994157
     },
     "1091227": {
@@ -158,21 +158,21 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 9.8397,
+      "popularity": 11.1946,
       "firstSeenAt": 1797396085608
     },
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
-      "releaseDate": "2026-12-23",
-      "popularity": 46.9361,
+      "releaseDate": "2026-12-25",
+      "popularity": 55.4184,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 4.6142,
+      "popularity": 5.4278,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -185,14 +185,14 @@
       "title": "The Angry Birds Movie 3",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 27.9531,
+      "popularity": 31.5231,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 67.2261,
+      "popularity": 60.5774,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -205,21 +205,21 @@
       "title": "Tender Loving Care",
       "origLang": "en",
       "releaseDate": "2026-12-11",
-      "popularity": 8.4507,
+      "popularity": 7.276,
       "firstSeenAt": 1796230302337
     },
     "1380163": {
       "title": "Pendulum",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 3.1863,
+      "popularity": 3.8269,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 18.2871,
+      "popularity": 19.2188,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -237,8 +237,8 @@
     "1421903": {
       "title": "Werwulf",
       "origLang": "en",
-      "releaseDate": "2026-12-25",
-      "popularity": 24.1524,
+      "releaseDate": "2026-12-24",
+      "popularity": 25.7448,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -251,7 +251,7 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 15.1086,
+      "popularity": 15.2891,
       "firstSeenAt": 1797598817677
     },
     "1473784": {
@@ -289,7 +289,7 @@
       "title": "Datang Akan Pergi",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 1.3852,
+      "popularity": 1.5552,
       "firstSeenAt": 1796230302337
     },
     "1590723": {
@@ -326,7 +326,7 @@
       "title": "Beneran Horor",
       "origLang": "id",
       "releaseDate": "2026-12-31",
-      "popularity": 1.0812,
+      "popularity": 1.0792,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
@@ -359,14 +359,14 @@
       "title": "Filosofi Teras",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 3.4056,
+      "popularity": 3.7164,
       "firstSeenAt": 1796230302337
     },
     "1653298": {
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 43.3085,
+      "popularity": 38.6542,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -379,7 +379,7 @@
       "title": "Rehearsals for a Revolution",
       "origLang": "fa",
       "releaseDate": "2027-01-08",
-      "popularity": 2.2481,
+      "popularity": 2.4168,
       "firstSeenAt": 1797434994157
     },
     "1691495": {
@@ -422,7 +422,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 11.1134,
+      "popularity": 10.7556,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -435,7 +435,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.1934,
+      "popularity": 1.1975,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
