@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797922276364,
-  "lastWakeupAt": 1797922276364,
+  "updatedAt": 1797955087879,
+  "lastWakeupAt": 1797955087879,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -131,7 +131,8 @@
     1241803,
     1584720,
     1870711,
-    1619544
+    1619544,
+    1666864
   ],
   "pendingMovies": {
     "1029639": {
@@ -154,6 +155,13 @@
       "popularity": 2.3082,
       "firstSeenAt": 1795578197872
     },
+    "1177369": {
+      "title": "The Legend of Zelda",
+      "origLang": "en",
+      "releaseDate": "2027-04-28",
+      "popularity": 6.4807,
+      "firstSeenAt": 1797955087879
+    },
     "1214368": {
       "title": "Golmaal 5",
       "origLang": "hi",
@@ -164,7 +172,7 @@
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-23",
       "popularity": 55.4184,
       "firstSeenAt": 1796230302337
     },
@@ -211,7 +219,7 @@
     "1380163": {
       "title": "Pendulum",
       "origLang": "en",
-      "releaseDate": "2027-01-01",
+      "releaseDate": "2026-12-21",
       "popularity": 3.8269,
       "firstSeenAt": 1796820697934
     },
@@ -237,7 +245,7 @@
     "1421903": {
       "title": "Werwulf",
       "origLang": "en",
-      "releaseDate": "2026-12-24",
+      "releaseDate": "2026-12-25",
       "popularity": 25.7448,
       "firstSeenAt": 1796230302337
     },
@@ -275,8 +283,9 @@
     },
     "1585239": {
       "title": "Club Kid",
-      "releaseDate": "2026-11-06",
-      "popularity": 23.5318,
+      "origLang": "en",
+      "releaseDate": "2026-11-04",
+      "popularity": 16.3249,
       "firstSeenAt": 1796643569348
     },
     "1586748": {
@@ -374,13 +383,6 @@
       "releaseDate": "2026-12-03",
       "popularity": 0.4989,
       "firstSeenAt": 1795578197872
-    },
-    "1666864": {
-      "title": "Rehearsals for a Revolution",
-      "origLang": "fa",
-      "releaseDate": "2027-01-08",
-      "popularity": 2.4168,
-      "firstSeenAt": 1797434994157
     },
     "1691495": {
       "title": "Hajatan Setan",
@@ -525,6 +527,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1666864",
+      "title": "Rehearsals for a Revolution",
+      "releaseDate": "2027-01-08",
+      "quality": "cam",
+      "detectedAt": 1797955087879
+    },
     {
       "id": "1619544",
       "title": "Felicidades",
@@ -727,13 +736,6 @@
       "releaseDate": "2026-12-09",
       "quality": "hd",
       "detectedAt": 1797396085619
-    },
-    {
-      "id": "1154730",
-      "title": "La Gradiva",
-      "releaseDate": "2026-12-18",
-      "quality": "cam",
-      "detectedAt": 1797396085620
     }
   ]
 }
