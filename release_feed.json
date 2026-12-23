@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1797975225698,
-  "lastWakeupAt": 1797975225698,
+  "updatedAt": 1797993249659,
+  "lastWakeupAt": 1797993249659,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -132,7 +132,8 @@
     1584720,
     1870711,
     1619544,
-    1666864
+    1666864,
+    1585239
   ],
   "pendingMovies": {
     "1029639": {
@@ -159,7 +160,7 @@
       "title": "The Legend of Zelda",
       "origLang": "en",
       "releaseDate": "2027-04-28",
-      "popularity": 6.4807,
+      "popularity": 34.0965,
       "firstSeenAt": 1797955087879
     },
     "1214368": {
@@ -173,7 +174,7 @@
       "title": "Jumanji: Open World",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 55.4184,
+      "popularity": 67.62,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
@@ -193,14 +194,14 @@
       "title": "The Angry Birds Movie 3",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 31.5231,
+      "popularity": 36.1995,
       "firstSeenAt": 1795578197872
     },
     "1301248": {
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 60.5774,
+      "popularity": 58.1872,
       "firstSeenAt": 1796230302337
     },
     "1319525": {
@@ -227,7 +228,7 @@
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 19.2188,
+      "popularity": 21.6444,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -259,7 +260,7 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 15.2891,
+      "popularity": 16.1433,
       "firstSeenAt": 1797598817677
     },
     "1473784": {
@@ -280,13 +281,6 @@
       "releaseDate": "2027-01-01",
       "popularity": 1.9924,
       "firstSeenAt": 1797791750558
-    },
-    "1585239": {
-      "title": "Club Kid",
-      "origLang": "en",
-      "releaseDate": "2026-11-04",
-      "popularity": 16.3249,
-      "firstSeenAt": 1796643569348
     },
     "1586748": {
       "title": "Ratu Petaka",
@@ -331,6 +325,13 @@
       "popularity": 1.9899,
       "firstSeenAt": 1796820697934
     },
+    "1604413": {
+      "title": "Banyak Anak Banyak Rejeki",
+      "origLang": "id",
+      "releaseDate": "2027-01-14",
+      "popularity": 1.4549,
+      "firstSeenAt": 1797993249659
+    },
     "1605869": {
       "title": "Beneran Horor",
       "origLang": "id",
@@ -350,6 +351,13 @@
       "releaseDate": "2026-11-05",
       "popularity": 1.7358,
       "firstSeenAt": 1795649969916
+    },
+    "1627840": {
+      "title": "Zona Merah",
+      "origLang": "id",
+      "releaseDate": "2027-01-14",
+      "popularity": 3.0693,
+      "firstSeenAt": 1797993249659
     },
     "1630464": {
       "title": "Clarissa",
@@ -375,7 +383,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 38.6542,
+      "popularity": 33.2972,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -424,7 +432,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.7556,
+      "popularity": 10.4281,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -437,7 +445,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.1975,
+      "popularity": 1.336,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -527,6 +535,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1585239",
+      "title": "Club Kid",
+      "releaseDate": "2026-11-04",
+      "quality": "hd",
+      "detectedAt": 1797993249659
+    },
     {
       "id": "1666864",
       "title": "Rehearsals for a Revolution",
@@ -729,13 +744,6 @@
       "releaseDate": "2026-11-26",
       "quality": "hd",
       "detectedAt": 1797396085618
-    },
-    {
-      "id": "1391021",
-      "title": "Once Upon a Time in the Middle East",
-      "releaseDate": "2026-12-09",
-      "quality": "hd",
-      "detectedAt": 1797396085619
     }
   ]
 }
