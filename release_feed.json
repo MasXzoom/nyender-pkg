@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798025885575,
-  "lastWakeupAt": 1798025885575,
+  "updatedAt": 1798052919112,
+  "lastWakeupAt": 1798052919112,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -161,7 +161,7 @@
       "title": "Billy Knight",
       "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.5539,
+      "popularity": 2.5325,
       "firstSeenAt": 1797434994157
     },
     "1091227": {
@@ -274,7 +274,7 @@
     "1421903": {
       "title": "Werwulf",
       "origLang": "en",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-24",
       "popularity": 29.5785,
       "firstSeenAt": 1796230302337
     },
