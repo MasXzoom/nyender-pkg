@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798072200702,
-  "lastWakeupAt": 1798072200702,
+  "updatedAt": 1798102776549,
+  "lastWakeupAt": 1798102776549,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -133,35 +133,39 @@
     1870711,
     1619544,
     1666864,
-    1585239
+    1585239,
+    1300926,
+    1406492,
+    1884240,
+    1590752
   ],
   "pendingMovies": {
     "621304": {
       "title": "Children of Blood and Bone",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 8.5834,
+      "popularity": 8.6152,
       "firstSeenAt": 1798025885575
     },
     "701244": {
       "title": "The Take",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 5.5483,
+      "popularity": 5.326,
       "firstSeenAt": 1798025885575
     },
     "822653": {
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "origLang": "ja",
       "releaseDate": "2027-01-16",
-      "popularity": 7.072,
+      "popularity": 7.139,
       "firstSeenAt": 1798025885575
     },
     "1029639": {
       "title": "Billy Knight",
       "origLang": "en",
       "releaseDate": "2027-01-08",
-      "popularity": 2.5325,
+      "popularity": 2.5004,
       "firstSeenAt": 1797434994157
     },
     "1091227": {
@@ -188,21 +192,21 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 11.6853,
+      "popularity": 11.2193,
       "firstSeenAt": 1797396085608
     },
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 67.62,
+      "popularity": 80.6963,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 5.8054,
+      "popularity": 5.752,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -211,25 +215,18 @@
       "popularity": 0.5381,
       "firstSeenAt": 1795578197872
     },
-    "1300926": {
-      "title": "The Angry Birds Movie 3",
-      "origLang": "en",
-      "releaseDate": "2026-12-23",
-      "popularity": 36.1995,
-      "firstSeenAt": 1795578197872
-    },
     "1301248": {
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 58.1872,
+      "popularity": 57.2527,
       "firstSeenAt": 1796230302337
     },
     "1316999": {
       "title": "Tangles",
       "origLang": "en",
       "releaseDate": "2026-11-27",
-      "popularity": 5.3539,
+      "popularity": 5.8555,
       "firstSeenAt": 1798025885575
     },
     "1319525": {
@@ -248,15 +245,15 @@
     "1380163": {
       "title": "Pendulum",
       "origLang": "en",
-      "releaseDate": "2026-12-21",
-      "popularity": 3.9324,
+      "releaseDate": "2027-01-01",
+      "popularity": 4.1464,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 21.6444,
+      "popularity": 20.458,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -265,17 +262,11 @@
       "popularity": 1.1902,
       "firstSeenAt": 1795578197872
     },
-    "1406492": {
-      "title": "La venganza del Charro Negro",
-      "releaseDate": "2026-10-22",
-      "popularity": 22.0409,
-      "firstSeenAt": 1795616943472
-    },
     "1421903": {
       "title": "Werwulf",
       "origLang": "en",
-      "releaseDate": "2026-12-24",
-      "popularity": 29.5785,
+      "releaseDate": "2026-12-25",
+      "popularity": 37.659,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -288,14 +279,14 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 16.1433,
+      "popularity": 17.1224,
       "firstSeenAt": 1797598817677
     },
     "1473784": {
       "title": "Bunker",
       "origLang": "en",
       "releaseDate": "2026-12-11",
-      "popularity": 5.3605,
+      "popularity": 5.8538,
       "firstSeenAt": 1795833856119
     },
     "1503023": {
@@ -315,7 +306,7 @@
       "title": "River",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 5.9089,
+      "popularity": 6.7818,
       "firstSeenAt": 1798025885575
     },
     "1586748": {
@@ -336,12 +327,6 @@
       "releaseDate": "2026-10-29",
       "popularity": 2.2663,
       "firstSeenAt": 1796323893923
-    },
-    "1590752": {
-      "title": "Pulang Kampung",
-      "releaseDate": "2026-11-26",
-      "popularity": 3.052,
-      "firstSeenAt": 1795833856119
     },
     "1590933": {
       "title": "汝、星のごとく",
@@ -392,7 +377,7 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 3.0693,
+      "popularity": 3.2764,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
@@ -426,7 +411,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 33.2972,
+      "popularity": 37.0096,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -475,7 +460,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.4281,
+      "popularity": 10.0953,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -531,28 +516,28 @@
       "title": "Alone on the Torre",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.5877,
+      "popularity": 4.6168,
       "firstSeenAt": 1798025885575
     },
     "1804914": {
       "title": "Sending Spree",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 5.322,
+      "popularity": 6.4147,
       "firstSeenAt": 1798025885575
     },
     "1805774": {
       "title": "Hold On, Pain Ends",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 5.1679,
+      "popularity": 4.841,
       "firstSeenAt": 1798025885575
     },
     "1806775": {
       "title": "Janja Garnbret vs Bibliographie",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.6216,
+      "popularity": 4.5555,
       "firstSeenAt": 1798025885575
     },
     "1811931": {
@@ -601,18 +586,39 @@
       "title": "What Remains",
       "origLang": "en",
       "releaseDate": "2027-01-16",
-      "popularity": 3.0763,
+      "popularity": 3.0644,
       "firstSeenAt": 1798025885575
-    },
-    "1884240": {
-      "title": "Doomsday Avengers",
-      "origLang": "en",
-      "releaseDate": "2026-12-04",
-      "popularity": 19.5366,
-      "firstSeenAt": 1797683339923
     }
   },
   "recentDrops": [
+    {
+      "id": "1300926",
+      "title": "The Angry Birds Movie 3",
+      "releaseDate": "2026-12-23",
+      "quality": "cam",
+      "detectedAt": 1798102776549
+    },
+    {
+      "id": "1406492",
+      "title": "La venganza del Charro Negro",
+      "releaseDate": "2026-10-22",
+      "quality": "cam",
+      "detectedAt": 1798102776550
+    },
+    {
+      "id": "1884240",
+      "title": "Doomsday Avengers",
+      "releaseDate": "2026-12-04",
+      "quality": "cam",
+      "detectedAt": 1798102776551
+    },
+    {
+      "id": "1590752",
+      "title": "Pulang Kampung",
+      "releaseDate": "2026-11-26",
+      "quality": "cam",
+      "detectedAt": 1798102776552
+    },
     {
       "id": "1585239",
       "title": "Club Kid",
@@ -794,34 +800,6 @@
       "releaseDate": "2026-11-18",
       "quality": "hd",
       "detectedAt": 1797396085614
-    },
-    {
-      "id": "1395627",
-      "title": "Vrushakarma",
-      "releaseDate": "2026-12-03",
-      "quality": "cam",
-      "detectedAt": 1797396085615
-    },
-    {
-      "id": "1599184",
-      "title": "Battle Through the Heavens: The Battle of Two Emperors",
-      "releaseDate": "2026-11-22",
-      "quality": "hd",
-      "detectedAt": 1797396085616
-    },
-    {
-      "id": "1088548",
-      "title": "Bitter Christmas",
-      "releaseDate": "2026-11-13",
-      "quality": "hd",
-      "detectedAt": 1797396085617
-    },
-    {
-      "id": "1690098",
-      "title": "Sidelined 3: End Game",
-      "releaseDate": "2026-11-26",
-      "quality": "hd",
-      "detectedAt": 1797396085618
     }
   ]
 }
