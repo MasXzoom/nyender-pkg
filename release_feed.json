@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798132866056,
-  "lastWakeupAt": 1798132866056,
+  "updatedAt": 1798153438041,
+  "lastWakeupAt": 1798153438041,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -138,7 +138,8 @@
     1406492,
     1884240,
     1590752,
-    1620334
+    1620334,
+    1563588
   ],
   "pendingMovies": {
     "621304": {
@@ -593,6 +594,13 @@
   },
   "recentDrops": [
     {
+      "id": "1563588",
+      "title": "The Red Hangar",
+      "releaseDate": "2027-01-15",
+      "quality": "cam",
+      "detectedAt": 1798153438041
+    },
+    {
       "id": "1620334",
       "title": "Zemsta",
       "releaseDate": "2026-12-23",
@@ -794,13 +802,6 @@
       "releaseDate": "2026-11-19",
       "quality": "cam",
       "detectedAt": 1797396085612
-    },
-    {
-      "id": "1697911",
-      "title": "Drummer Boy",
-      "releaseDate": "2026-11-06",
-      "quality": "hd",
-      "detectedAt": 1797396085613
     }
   ]
 }
