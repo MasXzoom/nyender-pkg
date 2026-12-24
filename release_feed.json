@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798102776549,
-  "lastWakeupAt": 1798102776549,
+  "updatedAt": 1798132866056,
+  "lastWakeupAt": 1798132866056,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -137,7 +137,8 @@
     1300926,
     1406492,
     1884240,
-    1590752
+    1590752,
+    1620334
   ],
   "pendingMovies": {
     "621304": {
@@ -265,7 +266,7 @@
     "1421903": {
       "title": "Werwulf",
       "origLang": "en",
-      "releaseDate": "2026-12-25",
+      "releaseDate": "2026-12-24",
       "popularity": 37.659,
       "firstSeenAt": 1796230302337
     },
@@ -592,6 +593,13 @@
   },
   "recentDrops": [
     {
+      "id": "1620334",
+      "title": "Zemsta",
+      "releaseDate": "2026-12-23",
+      "quality": "hd",
+      "detectedAt": 1798132866056
+    },
+    {
       "id": "1300926",
       "title": "The Angry Birds Movie 3",
       "releaseDate": "2026-12-23",
@@ -793,13 +801,6 @@
       "releaseDate": "2026-11-06",
       "quality": "hd",
       "detectedAt": 1797396085613
-    },
-    {
-      "id": "1561834",
-      "title": "Son Yemek",
-      "releaseDate": "2026-11-18",
-      "quality": "hd",
-      "detectedAt": 1797396085614
     }
   ]
 }
