@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798179898598,
-  "lastWakeupAt": 1798179898598,
+  "updatedAt": 1798213808373,
+  "lastWakeupAt": 1798213808373,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -142,7 +142,10 @@
     1563588,
     1520592,
     1473784,
-    701244
+    701244,
+    1260649,
+    1720486,
+    1579433
   ],
   "pendingMovies": {
     "621304": {
@@ -192,13 +195,6 @@
       "releaseDate": "2027-01-08",
       "popularity": 11.3281,
       "firstSeenAt": 1797396085608
-    },
-    "1260649": {
-      "title": "Jumanji: Open World",
-      "origLang": "en",
-      "releaseDate": "2026-12-23",
-      "popularity": 92.6767,
-      "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
@@ -334,7 +330,7 @@
       "title": "Banyak Anak Banyak Rejeki",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 1.4549,
+      "popularity": 1.492,
       "firstSeenAt": 1797993249659
     },
     "1605869": {
@@ -428,12 +424,6 @@
       "popularity": 0.6057,
       "firstSeenAt": 1795578197872
     },
-    "1720486": {
-      "title": "Lilo & Scratch",
-      "releaseDate": "2026-11-25",
-      "popularity": 9.7102,
-      "firstSeenAt": 1795578197872
-    },
     "1726370": {
       "title": "The Greatest Showdown",
       "releaseDate": "2026-12-22",
@@ -457,7 +447,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.336,
+      "popularity": 1.5241,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -575,6 +565,27 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1260649",
+      "title": "Jumanji: Open World",
+      "releaseDate": "2026-12-23",
+      "quality": "cam",
+      "detectedAt": 1798213808373
+    },
+    {
+      "id": "1720486",
+      "title": "Lilo & Scratch",
+      "releaseDate": "2026-11-25",
+      "quality": "cam",
+      "detectedAt": 1798213808374
+    },
+    {
+      "id": "1579433",
+      "title": "Mission: Cross 2",
+      "releaseDate": "2026-12-25",
+      "quality": "hd",
+      "detectedAt": 1798213808375
+    },
     {
       "id": "1520592",
       "title": "River",
@@ -763,27 +774,6 @@
       "releaseDate": "2027-01-08",
       "quality": "cam",
       "detectedAt": 1797434994159
-    },
-    {
-      "id": "1559982",
-      "title": "Give Me Some Sugah",
-      "releaseDate": "2026-12-16",
-      "quality": "hd",
-      "detectedAt": 1797434994160
-    },
-    {
-      "id": "1003596",
-      "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
-      "quality": "cam",
-      "detectedAt": 1797396085608
-    },
-    {
-      "id": "1402181",
-      "title": "Scene",
-      "releaseDate": "2026-11-05",
-      "quality": "hd",
-      "detectedAt": 1797396085609
     }
   ]
 }
