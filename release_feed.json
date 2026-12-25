@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798153438041,
-  "lastWakeupAt": 1798153438041,
+  "updatedAt": 1798179898598,
+  "lastWakeupAt": 1798179898598,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -139,28 +139,24 @@
     1884240,
     1590752,
     1620334,
-    1563588
+    1563588,
+    1520592,
+    1473784,
+    701244
   ],
   "pendingMovies": {
     "621304": {
       "title": "Children of Blood and Bone",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 8.6152,
-      "firstSeenAt": 1798025885575
-    },
-    "701244": {
-      "title": "The Take",
-      "origLang": "en",
-      "releaseDate": "2027-01-15",
-      "popularity": 5.326,
+      "popularity": 8.6105,
       "firstSeenAt": 1798025885575
     },
     "822653": {
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "origLang": "ja",
       "releaseDate": "2027-01-16",
-      "popularity": 7.139,
+      "popularity": 7.8044,
       "firstSeenAt": 1798025885575
     },
     "1029639": {
@@ -194,21 +190,21 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 11.2193,
+      "popularity": 11.3281,
       "firstSeenAt": 1797396085608
     },
     "1260649": {
       "title": "Jumanji: Open World",
       "origLang": "en",
       "releaseDate": "2026-12-23",
-      "popularity": 80.6963,
+      "popularity": 92.6767,
       "firstSeenAt": 1796230302337
     },
     "1287365": {
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 5.752,
+      "popularity": 5.9891,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -221,14 +217,14 @@
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 57.2527,
+      "popularity": 52.7934,
       "firstSeenAt": 1796230302337
     },
     "1316999": {
       "title": "Tangles",
       "origLang": "en",
       "releaseDate": "2026-11-27",
-      "popularity": 5.8555,
+      "popularity": 5.7823,
       "firstSeenAt": 1798025885575
     },
     "1319525": {
@@ -248,14 +244,14 @@
       "title": "Pendulum",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 4.1464,
+      "popularity": 3.9491,
       "firstSeenAt": 1796820697934
     },
     "1391239": {
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 20.458,
+      "popularity": 22.5169,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -268,7 +264,7 @@
       "title": "Werwulf",
       "origLang": "en",
       "releaseDate": "2026-12-24",
-      "popularity": 37.659,
+      "popularity": 45.519,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -281,15 +277,8 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 17.1224,
+      "popularity": 18.3295,
       "firstSeenAt": 1797598817677
-    },
-    "1473784": {
-      "title": "Bunker",
-      "origLang": "en",
-      "releaseDate": "2026-12-11",
-      "popularity": 5.8538,
-      "firstSeenAt": 1795833856119
     },
     "1503023": {
       "title": "重生2",
@@ -303,13 +292,6 @@
       "releaseDate": "2027-01-01",
       "popularity": 1.9924,
       "firstSeenAt": 1797791750558
-    },
-    "1520592": {
-      "title": "River",
-      "origLang": "en",
-      "releaseDate": "2027-01-15",
-      "popularity": 6.7818,
-      "firstSeenAt": 1798025885575
     },
     "1586748": {
       "title": "Ratu Petaka",
@@ -379,7 +361,7 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 3.2764,
+      "popularity": 3.6197,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
@@ -413,7 +395,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 37.0096,
+      "popularity": 37.0186,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -462,7 +444,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.0953,
+      "popularity": 10.5718,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -518,28 +500,28 @@
       "title": "Alone on the Torre",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.6168,
+      "popularity": 4.2503,
       "firstSeenAt": 1798025885575
     },
     "1804914": {
       "title": "Sending Spree",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 6.4147,
+      "popularity": 7.1748,
       "firstSeenAt": 1798025885575
     },
     "1805774": {
       "title": "Hold On, Pain Ends",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.841,
+      "popularity": 4.4197,
       "firstSeenAt": 1798025885575
     },
     "1806775": {
       "title": "Janja Garnbret vs Bibliographie",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.5555,
+      "popularity": 4.3657,
       "firstSeenAt": 1798025885575
     },
     "1811931": {
@@ -588,11 +570,32 @@
       "title": "What Remains",
       "origLang": "en",
       "releaseDate": "2027-01-16",
-      "popularity": 3.0644,
+      "popularity": 3.3041,
       "firstSeenAt": 1798025885575
     }
   },
   "recentDrops": [
+    {
+      "id": "1520592",
+      "title": "River",
+      "releaseDate": "2027-01-15",
+      "quality": "cam",
+      "detectedAt": 1798179898598
+    },
+    {
+      "id": "1473784",
+      "title": "Bunker",
+      "releaseDate": "2026-12-11",
+      "quality": "cam",
+      "detectedAt": 1798179898599
+    },
+    {
+      "id": "701244",
+      "title": "The Take",
+      "releaseDate": "2027-01-15",
+      "quality": "cam",
+      "detectedAt": 1798179898600
+    },
     {
       "id": "1563588",
       "title": "The Red Hangar",
@@ -781,27 +784,6 @@
       "releaseDate": "2026-11-05",
       "quality": "hd",
       "detectedAt": 1797396085609
-    },
-    {
-      "id": "656908",
-      "title": "Ramayana: Rise of a Legend",
-      "releaseDate": "2026-11-06",
-      "quality": "cam",
-      "detectedAt": 1797396085610
-    },
-    {
-      "id": "1796104",
-      "title": "Omega",
-      "releaseDate": "2026-10-29",
-      "quality": "hd",
-      "detectedAt": 1797396085611
-    },
-    {
-      "id": "1384528",
-      "title": "O.M: Operation Mole",
-      "releaseDate": "2026-11-19",
-      "quality": "cam",
-      "detectedAt": 1797396085612
     }
   ]
 }
