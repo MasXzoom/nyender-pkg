@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798252004170,
-  "lastWakeupAt": 1798252004170,
+  "updatedAt": 1798283123998,
+  "lastWakeupAt": 1798283123998,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -145,7 +145,8 @@
     701244,
     1260649,
     1720486,
-    1579433
+    1579433,
+    1370191
   ],
   "pendingMovies": {
     "621304": {
@@ -229,13 +230,6 @@
       "popularity": 1.979,
       "firstSeenAt": 1795616943472
     },
-    "1370191": {
-      "title": "Tender Loving Care",
-      "origLang": "en",
-      "releaseDate": "2026-12-11",
-      "popularity": 7.276,
-      "firstSeenAt": 1796230302337
-    },
     "1380163": {
       "title": "Pendulum",
       "origLang": "en",
@@ -247,7 +241,7 @@
       "title": "The Debut",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 22.5169,
+      "popularity": 26.6737,
       "firstSeenAt": 1795578197872
     },
     "1398505": {
@@ -330,14 +324,14 @@
       "title": "Banyak Anak Banyak Rejeki",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 1.492,
+      "popularity": 1.5649,
       "firstSeenAt": 1797993249659
     },
     "1605869": {
       "title": "Beneran Horor",
       "origLang": "id",
       "releaseDate": "2026-12-31",
-      "popularity": 1.0792,
+      "popularity": 1.6993,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
@@ -357,7 +351,7 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 3.6197,
+      "popularity": 3.982,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
@@ -447,7 +441,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.5241,
+      "popularity": 1.4666,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -565,6 +559,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1370191",
+      "title": "Tender Loving Care",
+      "releaseDate": "2026-12-11",
+      "quality": "cam",
+      "detectedAt": 1798283123998
+    },
     {
       "id": "1260649",
       "title": "Jumanji: Open World",
@@ -767,13 +768,6 @@
       "releaseDate": "2026-10-23",
       "quality": "cam",
       "detectedAt": 1797434994158
-    },
-    {
-      "id": "1151265",
-      "title": "Cloud Girl",
-      "releaseDate": "2027-01-08",
-      "quality": "cam",
-      "detectedAt": 1797434994159
     }
   ]
 }
