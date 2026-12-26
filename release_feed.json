@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798307094491,
-  "lastWakeupAt": 1798307094491,
+  "updatedAt": 1798322488863,
+  "lastWakeupAt": 1798322488863,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -147,7 +147,8 @@
     1720486,
     1579433,
     1370191,
-    1860352
+    1860352,
+    1391239
   ],
   "pendingMovies": {
     "621304": {
@@ -238,13 +239,6 @@
       "popularity": 4.5272,
       "firstSeenAt": 1796820697934
     },
-    "1391239": {
-      "title": "The Debut",
-      "origLang": "en",
-      "releaseDate": "2027-01-13",
-      "popularity": 26.6737,
-      "firstSeenAt": 1795578197872
-    },
     "1398505": {
       "title": "Desember Jani",
       "releaseDate": "2026-12-10",
@@ -270,6 +264,13 @@
       "releaseDate": "2027-01-13",
       "popularity": 20.7268,
       "firstSeenAt": 1797598817677
+    },
+    "1450980": {
+      "title": "FING!",
+      "origLang": "en",
+      "releaseDate": "2027-01-15",
+      "popularity": 5.5164,
+      "firstSeenAt": 1798322488863
     },
     "1503023": {
       "title": "重生2",
@@ -561,6 +562,13 @@
   },
   "recentDrops": [
     {
+      "id": "1391239",
+      "title": "The Debut",
+      "releaseDate": "2027-01-13",
+      "quality": "cam",
+      "detectedAt": 1798322488863
+    },
+    {
       "id": "1370191",
       "title": "Tender Loving Care",
       "releaseDate": "2026-12-11",
@@ -762,13 +770,6 @@
       "releaseDate": "2026-12-15",
       "quality": "cam",
       "detectedAt": 1797434994157
-    },
-    {
-      "id": "1375156",
-      "title": "Udta Teer",
-      "releaseDate": "2026-10-23",
-      "quality": "cam",
-      "detectedAt": 1797434994158
     }
   ]
 }
