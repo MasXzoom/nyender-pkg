@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798322488863,
-  "lastWakeupAt": 1798322488863,
+  "updatedAt": 1798335682056,
+  "lastWakeupAt": 1798335682056,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -189,7 +189,7 @@
       "title": "The Legend of Zelda",
       "origLang": "en",
       "releaseDate": "2027-04-28",
-      "popularity": 34.0965,
+      "popularity": 32.1331,
       "firstSeenAt": 1797955087879
     },
     "1214368": {
@@ -216,7 +216,7 @@
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 53.3652,
+      "popularity": 61.8214,
       "firstSeenAt": 1796230302337
     },
     "1316999": {
@@ -249,7 +249,7 @@
       "title": "Werwulf",
       "origLang": "en",
       "releaseDate": "2026-12-24",
-      "popularity": 60.597,
+      "popularity": 87.707,
       "firstSeenAt": 1796230302337
     },
     "1433568": {
@@ -387,7 +387,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 35.8696,
+      "popularity": 38.8167,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -430,7 +430,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.2178,
+      "popularity": 10.3477,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
