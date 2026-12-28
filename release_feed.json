@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798410437786,
-  "lastWakeupAt": 1798410437786,
+  "updatedAt": 1798440913414,
+  "lastWakeupAt": 1798440913414,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -149,7 +149,8 @@
     1370191,
     1860352,
     1391239,
-    1322273
+    1322273,
+    1421903
   ],
   "pendingMovies": {
     "621304": {
@@ -217,7 +218,7 @@
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 61.8214,
+      "popularity": 62.5137,
       "firstSeenAt": 1796230302337
     },
     "1316999": {
@@ -231,7 +232,7 @@
       "title": "இரண்டு வானம்",
       "origLang": "ta",
       "releaseDate": "2026-12-25",
-      "popularity": 34.5252,
+      "popularity": 57.3343,
       "firstSeenAt": 1798390836590
     },
     "1319525": {
@@ -252,13 +253,6 @@
       "releaseDate": "2026-12-10",
       "popularity": 1.1902,
       "firstSeenAt": 1795578197872
-    },
-    "1421903": {
-      "title": "Werwulf",
-      "origLang": "en",
-      "releaseDate": "2026-12-24",
-      "popularity": 87.707,
-      "firstSeenAt": 1796230302337
     },
     "1433568": {
       "title": "粽邪4：坤蒂拉娜",
@@ -341,7 +335,7 @@
       "title": "Beneran Horor",
       "origLang": "id",
       "releaseDate": "2026-12-31",
-      "popularity": 1.709,
+      "popularity": 1.9109,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
@@ -361,7 +355,7 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 3.8384,
+      "popularity": 4.0136,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
@@ -369,6 +363,13 @@
       "releaseDate": "2026-12-18",
       "popularity": 3.822,
       "firstSeenAt": 1796498346951
+    },
+    "1632177": {
+      "title": "23 Detik",
+      "origLang": "id",
+      "releaseDate": "2027-01-14",
+      "popularity": 1.5043,
+      "firstSeenAt": 1798440913414
     },
     "1632665": {
       "title": "January 12 Vidudala",
@@ -395,7 +396,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 38.8167,
+      "popularity": 39.7389,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -438,7 +439,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.3477,
+      "popularity": 10.4702,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -451,7 +452,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.557,
+      "popularity": 2.0261,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -494,7 +495,7 @@
       "title": "Masa Indah Lainnya",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 1.5975,
+      "popularity": 1.5981,
       "firstSeenAt": 1798361939192
     },
     "1804909": {
@@ -576,6 +577,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1421903",
+      "title": "Werwulf",
+      "releaseDate": "2026-12-24",
+      "quality": "cam",
+      "detectedAt": 1798440913414
+    },
     {
       "id": "1391239",
       "title": "The Debut",
@@ -778,13 +786,6 @@
       "releaseDate": "2026-10-16",
       "quality": "hd",
       "detectedAt": 1797462523951
-    },
-    {
-      "id": "1170608",
-      "title": "Dune: Bagian Tiga",
-      "releaseDate": "2026-12-15",
-      "quality": "cam",
-      "detectedAt": 1797434994157
     }
   ]
 }
