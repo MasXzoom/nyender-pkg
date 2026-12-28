@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798440913414,
-  "lastWakeupAt": 1798440913414,
+  "updatedAt": 1798485224028,
+  "lastWakeupAt": 1798485224028,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -157,14 +157,14 @@
       "title": "Children of Blood and Bone",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 9.9162,
+      "popularity": 11.0596,
       "firstSeenAt": 1798025885575
     },
     "822653": {
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "origLang": "ja",
       "releaseDate": "2027-01-16",
-      "popularity": 9.0624,
+      "popularity": 9.9811,
       "firstSeenAt": 1798025885575
     },
     "1029639": {
@@ -198,14 +198,21 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 9.4249,
+      "popularity": 8.9496,
       "firstSeenAt": 1797396085608
+    },
+    "1234054": {
+      "title": "Rafadan Tayfa: Gordion",
+      "origLang": "tr",
+      "releaseDate": "2026-12-24",
+      "popularity": 35.8936,
+      "firstSeenAt": 1798485224028
     },
     "1287365": {
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 6.2103,
+      "popularity": 6.1454,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -225,7 +232,7 @@
       "title": "Tangles",
       "origLang": "en",
       "releaseDate": "2026-11-27",
-      "popularity": 7.2323,
+      "popularity": 8.8621,
       "firstSeenAt": 1798025885575
     },
     "1318314": {
@@ -245,7 +252,7 @@
       "title": "Pendulum",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 4.2226,
+      "popularity": 5.4187,
       "firstSeenAt": 1796820697934
     },
     "1398505": {
@@ -264,14 +271,14 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 20.4429,
+      "popularity": 20.1852,
       "firstSeenAt": 1797598817677
     },
     "1450980": {
       "title": "FING!",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.2086,
+      "popularity": 4.6473,
       "firstSeenAt": 1798322488863
     },
     "1503023": {
@@ -502,14 +509,14 @@
       "title": "Alone on the Torre",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.2384,
+      "popularity": 4.4229,
       "firstSeenAt": 1798025885575
     },
     "1804914": {
       "title": "Sending Spree",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 9.495,
+      "popularity": 10.894,
       "firstSeenAt": 1798025885575
     },
     "1805774": {
@@ -572,7 +579,7 @@
       "title": "What Remains",
       "origLang": "en",
       "releaseDate": "2027-01-16",
-      "popularity": 4.1422,
+      "popularity": 4.3818,
       "firstSeenAt": 1798025885575
     }
   },
