@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798485224028,
-  "lastWakeupAt": 1798485224028,
+  "updatedAt": 1798513405092,
+  "lastWakeupAt": 1798513405092,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -205,7 +205,7 @@
       "title": "Rafadan Tayfa: Gordion",
       "origLang": "tr",
       "releaseDate": "2026-12-24",
-      "popularity": 35.8936,
+      "popularity": 31.3909,
       "firstSeenAt": 1798485224028
     },
     "1287365": {
@@ -225,7 +225,7 @@
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 62.5137,
+      "popularity": 60.0703,
       "firstSeenAt": 1796230302337
     },
     "1316999": {
@@ -239,7 +239,7 @@
       "title": "இரண்டு வானம்",
       "origLang": "ta",
       "releaseDate": "2026-12-25",
-      "popularity": 57.3343,
+      "popularity": 76.8892,
       "firstSeenAt": 1798390836590
     },
     "1319525": {
@@ -403,7 +403,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 39.7389,
+      "popularity": 38.7568,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -446,7 +446,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.4702,
+      "popularity": 10.7834,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
