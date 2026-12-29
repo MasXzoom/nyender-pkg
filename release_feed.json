@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798513405092,
-  "lastWakeupAt": 1798513405092,
+  "updatedAt": 1798548370791,
+  "lastWakeupAt": 1798548370791,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -150,21 +150,22 @@
     1860352,
     1391239,
     1322273,
-    1421903
+    1421903,
+    1318314
   ],
   "pendingMovies": {
     "621304": {
       "title": "Children of Blood and Bone",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 11.0596,
+      "popularity": 12.0467,
       "firstSeenAt": 1798025885575
     },
     "822653": {
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "origLang": "ja",
       "releaseDate": "2027-01-16",
-      "popularity": 9.9811,
+      "popularity": 9.2126,
       "firstSeenAt": 1798025885575
     },
     "1029639": {
@@ -198,7 +199,7 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 8.9496,
+      "popularity": 8.1193,
       "firstSeenAt": 1797396085608
     },
     "1234054": {
@@ -212,7 +213,7 @@
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 6.1454,
+      "popularity": 6.6093,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -228,19 +229,19 @@
       "popularity": 60.0703,
       "firstSeenAt": 1796230302337
     },
+    "1313587": {
+      "title": "GROTESQQQUE",
+      "origLang": "ja",
+      "releaseDate": "2026-11-06",
+      "popularity": 19.3913,
+      "firstSeenAt": 1798548370791
+    },
     "1316999": {
       "title": "Tangles",
       "origLang": "en",
       "releaseDate": "2026-11-27",
-      "popularity": 8.8621,
+      "popularity": 9.6116,
       "firstSeenAt": 1798025885575
-    },
-    "1318314": {
-      "title": "இரண்டு வானம்",
-      "origLang": "ta",
-      "releaseDate": "2026-12-25",
-      "popularity": 76.8892,
-      "firstSeenAt": 1798390836590
     },
     "1319525": {
       "title": "จีบซ้ำซ้ำ เฮนรี่จำไม่ได้",
@@ -252,7 +253,7 @@
       "title": "Pendulum",
       "origLang": "en",
       "releaseDate": "2027-01-01",
-      "popularity": 5.4187,
+      "popularity": 5.8254,
       "firstSeenAt": 1796820697934
     },
     "1398505": {
@@ -271,14 +272,14 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 20.1852,
+      "popularity": 22.2794,
       "firstSeenAt": 1797598817677
     },
     "1450980": {
       "title": "FING!",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.6473,
+      "popularity": 6.0495,
       "firstSeenAt": 1798322488863
     },
     "1503023": {
@@ -342,7 +343,7 @@
       "title": "Beneran Horor",
       "origLang": "id",
       "releaseDate": "2026-12-31",
-      "popularity": 1.9109,
+      "popularity": 2.3156,
       "firstSeenAt": 1796820697934
     },
     "1607692": {
@@ -362,7 +363,7 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 4.0136,
+      "popularity": 4.0089,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
@@ -375,7 +376,7 @@
       "title": "23 Detik",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 1.5043,
+      "popularity": 1.5132,
       "firstSeenAt": 1798440913414
     },
     "1632665": {
@@ -459,7 +460,7 @@
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 2.0261,
+      "popularity": 1.8794,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -502,21 +503,21 @@
       "title": "Masa Indah Lainnya",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 1.5981,
+      "popularity": 1.8756,
       "firstSeenAt": 1798361939192
     },
     "1804909": {
       "title": "Alone on the Torre",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.4229,
+      "popularity": 4.8306,
       "firstSeenAt": 1798025885575
     },
     "1804914": {
       "title": "Sending Spree",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 10.894,
+      "popularity": 11.7755,
       "firstSeenAt": 1798025885575
     },
     "1805774": {
@@ -579,11 +580,18 @@
       "title": "What Remains",
       "origLang": "en",
       "releaseDate": "2027-01-16",
-      "popularity": 4.3818,
+      "popularity": 4.1222,
       "firstSeenAt": 1798025885575
     }
   },
   "recentDrops": [
+    {
+      "id": "1318314",
+      "title": "Irandu Vaanam",
+      "releaseDate": "2026-12-25",
+      "quality": "cam",
+      "detectedAt": 1798548370791
+    },
     {
       "id": "1421903",
       "title": "Werwulf",
@@ -786,13 +794,6 @@
       "releaseDate": "2026-12-30",
       "quality": "cam",
       "detectedAt": 1797487596669
-    },
-    {
-      "id": "1458099",
-      "title": "The Only Living Pickpocket in New York",
-      "releaseDate": "2026-10-16",
-      "quality": "hd",
-      "detectedAt": 1797462523951
     }
   ]
 }
