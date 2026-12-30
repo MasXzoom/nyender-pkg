@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798598873114,
-  "lastWakeupAt": 1798598873114,
+  "updatedAt": 1798631960361,
+  "lastWakeupAt": 1798631960361,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -152,7 +152,8 @@
     1322273,
     1421903,
     1318314,
-    1439881
+    1439881,
+    1433568
   ],
   "pendingMovies": {
     "621304": {
@@ -284,12 +285,6 @@
       "popularity": 1.1902,
       "firstSeenAt": 1795578197872
     },
-    "1433568": {
-      "title": "粽邪4：坤蒂拉娜",
-      "releaseDate": "2026-10-23",
-      "popularity": 2.4304,
-      "firstSeenAt": 1795578197872
-    },
     "1440769": {
       "title": "The Beekeeper 2",
       "origLang": "en",
@@ -386,7 +381,7 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 4.0089,
+      "popularity": 4.5998,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
@@ -437,6 +432,13 @@
       "popularity": 0.4989,
       "firstSeenAt": 1795578197872
     },
+    "1675781": {
+      "title": "Harga Teman",
+      "origLang": "id",
+      "releaseDate": "2027-01-21",
+      "popularity": 4.0621,
+      "firstSeenAt": 1798631960361
+    },
     "1691495": {
       "title": "Hajatan Setan",
       "releaseDate": "2026-12-03",
@@ -480,11 +482,18 @@
       "popularity": 0.104,
       "firstSeenAt": 1795578197872
     },
+    "1770195": {
+      "title": "Fatima",
+      "origLang": "id",
+      "releaseDate": "2027-01-21",
+      "popularity": 1.87,
+      "firstSeenAt": 1798631960361
+    },
     "1770196": {
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.8794,
+      "popularity": 1.9183,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -616,6 +625,13 @@
     }
   },
   "recentDrops": [
+    {
+      "id": "1433568",
+      "title": "The Rope Curse 4: Kuntilanak",
+      "releaseDate": "2026-10-23",
+      "quality": "hd",
+      "detectedAt": 1798631960361
+    },
     {
       "id": "1439881",
       "title": "Imposters",
@@ -818,13 +834,6 @@
       "releaseDate": "2026-12-11",
       "quality": "cam",
       "detectedAt": 1797487596667
-    },
-    {
-      "id": "1545057",
-      "title": "Final Interview",
-      "releaseDate": "2026-11-06",
-      "quality": "cam",
-      "detectedAt": 1797487596668
     }
   ]
 }
