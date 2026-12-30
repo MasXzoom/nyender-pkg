@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798579182307,
-  "lastWakeupAt": 1798579182307,
+  "updatedAt": 1798598873114,
+  "lastWakeupAt": 1798598873114,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -151,22 +151,30 @@
     1391239,
     1322273,
     1421903,
-    1318314
+    1318314,
+    1439881
   ],
   "pendingMovies": {
     "621304": {
       "title": "Children of Blood and Bone",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 12.0467,
+      "popularity": 12.1138,
       "firstSeenAt": 1798025885575
     },
     "822653": {
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "origLang": "ja",
       "releaseDate": "2027-01-16",
-      "popularity": 9.2126,
+      "popularity": 8.7305,
       "firstSeenAt": 1798025885575
+    },
+    "947493": {
+      "title": "Iron Boy",
+      "origLang": "fr",
+      "releaseDate": "2027-01-22",
+      "popularity": 5.0971,
+      "firstSeenAt": 1798598873114
     },
     "1029639": {
       "title": "Billy Knight",
@@ -188,6 +196,13 @@
       "popularity": 2.3082,
       "firstSeenAt": 1795578197872
     },
+    "1124006": {
+      "title": "Lords of War",
+      "origLang": "en",
+      "releaseDate": "2027-01-22",
+      "popularity": 6.5868,
+      "firstSeenAt": 1798598873114
+    },
     "1177369": {
       "title": "The Legend of Zelda",
       "origLang": "en",
@@ -199,21 +214,21 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 8.1193,
+      "popularity": 7.0513,
       "firstSeenAt": 1797396085608
     },
     "1234054": {
       "title": "Rafadan Tayfa: Gordion",
       "origLang": "tr",
       "releaseDate": "2026-12-24",
-      "popularity": 31.3909,
+      "popularity": 33.9514,
       "firstSeenAt": 1798485224028
     },
     "1287365": {
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 6.6093,
+      "popularity": 6.0892,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -226,7 +241,7 @@
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 60.0703,
+      "popularity": 60.8445,
       "firstSeenAt": 1796230302337
     },
     "1313587": {
@@ -240,7 +255,7 @@
       "title": "Tangles",
       "origLang": "en",
       "releaseDate": "2026-11-27",
-      "popularity": 9.6116,
+      "popularity": 9.0682,
       "firstSeenAt": 1798025885575
     },
     "1319525": {
@@ -248,6 +263,13 @@
       "releaseDate": "2026-10-23",
       "popularity": 1.979,
       "firstSeenAt": 1795616943472
+    },
+    "1365598": {
+      "title": "Arnie & Barney",
+      "origLang": "en",
+      "releaseDate": "2027-01-22",
+      "popularity": 5.5214,
+      "firstSeenAt": 1798598873114
     },
     "1380163": {
       "title": "Pendulum",
@@ -272,14 +294,14 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 22.2794,
+      "popularity": 23.2794,
       "firstSeenAt": 1797598817677
     },
     "1450980": {
       "title": "FING!",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 6.0495,
+      "popularity": 5.5393,
       "firstSeenAt": 1798322488863
     },
     "1503023": {
@@ -316,8 +338,9 @@
     },
     "1590933": {
       "title": "汝、星のごとく",
+      "origLang": "ja",
       "releaseDate": "2026-11-27",
-      "popularity": 4.6396,
+      "popularity": 4.2734,
       "firstSeenAt": 1795616943472
     },
     "1596276": {
@@ -368,8 +391,9 @@
     },
     "1630464": {
       "title": "Clarissa",
+      "origLang": "en",
       "releaseDate": "2026-12-18",
-      "popularity": 3.822,
+      "popularity": 5.0833,
       "firstSeenAt": 1796498346951
     },
     "1632177": {
@@ -390,7 +414,7 @@
       "title": "Filosofi Teras",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 3.7164,
+      "popularity": 4.9063,
       "firstSeenAt": 1796230302337
     },
     "1645468": {
@@ -404,7 +428,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 38.7568,
+      "popularity": 36.5518,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
@@ -447,7 +471,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.7834,
+      "popularity": 10.4354,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -510,14 +534,14 @@
       "title": "Alone on the Torre",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 4.8306,
+      "popularity": 4.5232,
       "firstSeenAt": 1798025885575
     },
     "1804914": {
       "title": "Sending Spree",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 11.7755,
+      "popularity": 12.3771,
       "firstSeenAt": 1798025885575
     },
     "1805774": {
@@ -587,11 +611,18 @@
       "title": "Gay Guy Straight Guy Situation",
       "origLang": "en",
       "releaseDate": "2027-01-09",
-      "popularity": 7.894,
+      "popularity": 8.3649,
       "firstSeenAt": 1798579182307
     }
   },
   "recentDrops": [
+    {
+      "id": "1439881",
+      "title": "Imposters",
+      "releaseDate": "2027-01-22",
+      "quality": "cam",
+      "detectedAt": 1798598873114
+    },
     {
       "id": "1318314",
       "title": "Irandu Vaanam",
@@ -794,13 +825,6 @@
       "releaseDate": "2026-11-06",
       "quality": "cam",
       "detectedAt": 1797487596668
-    },
-    {
-      "id": "1286030",
-      "title": "Apophis 2029",
-      "releaseDate": "2026-12-30",
-      "quality": "cam",
-      "detectedAt": 1797487596669
     }
   ]
 }
