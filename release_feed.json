@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798679296732,
-  "lastWakeupAt": 1798673470404,
+  "updatedAt": 1798709729491,
+  "lastWakeupAt": 1798709729491,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -160,21 +160,21 @@
       "title": "Children of Blood and Bone",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 12.1138,
+      "popularity": 13.0847,
       "firstSeenAt": 1798025885575
     },
     "822653": {
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "origLang": "ja",
       "releaseDate": "2027-01-16",
-      "popularity": 8.7305,
+      "popularity": 9.0251,
       "firstSeenAt": 1798025885575
     },
     "947493": {
       "title": "Iron Boy",
       "origLang": "fr",
       "releaseDate": "2027-01-22",
-      "popularity": 5.0971,
+      "popularity": 5.4296,
       "firstSeenAt": 1798598873114
     },
     "1029639": {
@@ -201,7 +201,7 @@
       "title": "Lords of War",
       "origLang": "en",
       "releaseDate": "2027-01-22",
-      "popularity": 6.5868,
+      "popularity": 7.8666,
       "firstSeenAt": 1798598873114
     },
     "1177369": {
@@ -215,7 +215,7 @@
       "title": "Golmaal 5",
       "origLang": "hi",
       "releaseDate": "2027-01-08",
-      "popularity": 7.0513,
+      "popularity": 7.7752,
       "firstSeenAt": 1797396085608
     },
     "1234054": {
@@ -229,7 +229,7 @@
       "title": "The Liberation",
       "origLang": "en",
       "releaseDate": "2026-11-06",
-      "popularity": 6.0892,
+      "popularity": 6.3596,
       "firstSeenAt": 1797434994157
     },
     "1289720": {
@@ -256,7 +256,7 @@
       "title": "Tangles",
       "origLang": "en",
       "releaseDate": "2026-11-27",
-      "popularity": 9.0682,
+      "popularity": 9.4997,
       "firstSeenAt": 1798025885575
     },
     "1319525": {
@@ -269,7 +269,7 @@
       "title": "Arnie & Barney",
       "origLang": "en",
       "releaseDate": "2027-01-22",
-      "popularity": 5.5214,
+      "popularity": 6.1348,
       "firstSeenAt": 1798598873114
     },
     "1380163": {
@@ -289,14 +289,14 @@
       "title": "The Beekeeper 2",
       "origLang": "en",
       "releaseDate": "2027-01-13",
-      "popularity": 23.2794,
+      "popularity": 23.8026,
       "firstSeenAt": 1797598817677
     },
     "1450980": {
       "title": "FING!",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 5.5393,
+      "popularity": 5.1331,
       "firstSeenAt": 1798322488863
     },
     "1503023": {
@@ -381,14 +381,14 @@
       "title": "Zona Merah",
       "origLang": "id",
       "releaseDate": "2027-01-14",
-      "popularity": 4.5998,
+      "popularity": 5.9449,
       "firstSeenAt": 1797993249659
     },
     "1630464": {
       "title": "Clarissa",
       "origLang": "en",
       "releaseDate": "2026-12-18",
-      "popularity": 5.0833,
+      "popularity": 5.9635,
       "firstSeenAt": 1796498346951
     },
     "1632177": {
@@ -409,7 +409,7 @@
       "title": "Filosofi Teras",
       "origLang": "id",
       "releaseDate": "2026-12-24",
-      "popularity": 4.9063,
+      "popularity": 5.1996,
       "firstSeenAt": 1796230302337
     },
     "1645468": {
@@ -436,7 +436,7 @@
       "title": "Harga Teman",
       "origLang": "id",
       "releaseDate": "2027-01-21",
-      "popularity": 4.0621,
+      "popularity": 3.7671,
       "firstSeenAt": 1798631960361
     },
     "1691495": {
@@ -473,7 +473,7 @@
       "title": "3726 MDPL",
       "origLang": "id",
       "releaseDate": "2026-12-03",
-      "popularity": 10.4354,
+      "popularity": 10.3542,
       "firstSeenAt": 1795578197872
     },
     "1733142": {
@@ -486,14 +486,14 @@
       "title": "Fatima",
       "origLang": "id",
       "releaseDate": "2027-01-21",
-      "popularity": 1.87,
+      "popularity": 2.0268,
       "firstSeenAt": 1798631960361
     },
     "1770196": {
       "title": "Gak Masuk Akal",
       "origLang": "id",
       "releaseDate": "2027-01-07",
-      "popularity": 1.9183,
+      "popularity": 2.1958,
       "firstSeenAt": 1797743781722
     },
     "1771024": {
@@ -550,7 +550,7 @@
       "title": "Sending Spree",
       "origLang": "en",
       "releaseDate": "2027-01-15",
-      "popularity": 12.3771,
+      "popularity": 12.3138,
       "firstSeenAt": 1798025885575
     },
     "1805774": {
@@ -613,14 +613,14 @@
       "title": "What Remains",
       "origLang": "en",
       "releaseDate": "2027-01-16",
-      "popularity": 4.8442,
+      "popularity": 5.2965,
       "firstSeenAt": 1798025885575
     },
     "1890369": {
       "title": "Gay Guy Straight Guy Situation",
       "origLang": "en",
       "releaseDate": "2027-01-09",
-      "popularity": 8.3649,
+      "popularity": 8.1159,
       "firstSeenAt": 1798579182307
     }
   },
