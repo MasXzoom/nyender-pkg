@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798673470404,
+  "updatedAt": 1798679296732,
   "lastWakeupAt": 1798673470404,
   "knownStreamableIds": [
     1300968,
@@ -222,7 +222,7 @@
       "title": "Rafadan Tayfa: Gordion",
       "origLang": "tr",
       "releaseDate": "2026-12-24",
-      "popularity": 33.9514,
+      "popularity": 34.2525,
       "firstSeenAt": 1798485224028
     },
     "1287365": {
@@ -242,14 +242,14 @@
       "title": "2 Aile Arasında",
       "origLang": "tr",
       "releaseDate": "2026-12-03",
-      "popularity": 60.8445,
+      "popularity": 59.6952,
       "firstSeenAt": 1796230302337
     },
     "1313587": {
-      "title": "GROTESQQQUE",
+      "title": "GROTESQQQUE -グロテスク-",
       "origLang": "ja",
       "releaseDate": "2026-11-06",
-      "popularity": 19.3913,
+      "popularity": 17.9544,
       "firstSeenAt": 1798548370791
     },
     "1316999": {
@@ -423,7 +423,7 @@
       "title": "ประเสริฐ",
       "origLang": "th",
       "releaseDate": "2026-11-26",
-      "popularity": 36.5518,
+      "popularity": 35.1422,
       "firstSeenAt": 1796411404583
     },
     "1657112": {
