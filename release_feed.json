@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "updatedAt": 1798822124068,
-  "lastWakeupAt": 1798822124068,
+  "updatedAt": 1798847438289,
+  "lastWakeupAt": 1798847438289,
   "knownStreamableIds": [
     1300968,
     969681,
@@ -264,6 +264,13 @@
       "releaseDate": "2026-10-23",
       "popularity": 1.979,
       "firstSeenAt": 1795616943472
+    },
+    "1357301": {
+      "title": "A Cool Fish 3",
+      "origLang": "zh",
+      "releaseDate": "2027-01-15",
+      "popularity": 9.8059,
+      "firstSeenAt": 1798847438289
     },
     "1365598": {
       "title": "Arnie & Barney",
@@ -613,7 +620,7 @@
       "title": "What Remains",
       "origLang": "en",
       "releaseDate": "2027-01-16",
-      "popularity": 5.2965,
+      "popularity": 5.5832,
       "firstSeenAt": 1798025885575
     },
     "1883281": {
